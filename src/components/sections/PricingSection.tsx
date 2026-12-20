@@ -62,7 +62,8 @@ export function PricingSection() {
   const activePrice = selectedPlan.prices[accounts].toFixed(2);
 
   return (
-    <Section id="preise" tinted>
+    <>
+      <Section id="preise" tinted className="scroll-mt-20">
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <Badge variant="accent" className="mb-3">
@@ -218,8 +219,9 @@ export function PricingSection() {
           })}
         </div>
       </Container>
+      </Section>
 
-      {/* Clean, Simple, Pro Order Modal */}
+      {/* Clean, Simple, Pro Order Modal (Portaled to document.body — zero jump/clip) */}
       <Modal
         open={modalOpen}
         onClose={() => setModalOpen(false)}
@@ -327,6 +329,6 @@ export function PricingSection() {
           </Button>
         </form>
       </Modal>
-    </Section>
+    </>
   );
 }
