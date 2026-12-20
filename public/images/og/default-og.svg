@@ -1,25 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050506"/>
-      <stop offset="55%" stop-color="#0d0d10"/>
-      <stop offset="100%" stop-color="#17171c"/>
+      <stop offset="0%" stop-color="#060608"/>
+      <stop offset="55%" stop-color="#110c09"/>
+      <stop offset="100%" stop-color="#1a120d"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
-  <rect x="44" y="44" width="1112" height="542" rx="28" fill="none" stroke="#2c2c34" stroke-width="1.5"/>
+  <circle cx="980" cy="140" r="280" fill="#f97316" opacity="0.14"/>
+  <rect x="44" y="44" width="1112" height="542" rx="28" fill="none" stroke="rgba(249,115,22,0.38)" stroke-width="1.5"/>
 
-  <rect x="88" y="88" width="64" height="64" rx="16" fill="#ffffff"/>
-  <text x="120" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#050506">TV</text>
+  <rect x="88" y="88" width="64" height="64" rx="16" fill="url(#orangeGrad)"/>
+  <text x="120" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#09090b">TV</text>
 
-  <text x="172" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5" fill="#ffffff">RegularIPTV</text>
-  <text x="172" y="154" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#a1a1aa">regulariptv.com · Deutschland</text>
+  <text x="172" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5" fill="#ffffff">Regular<tspan fill="#f97316">IPTV</tspan></text>
+  <text x="172" y="154" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#c4c4cf">regulariptv.com · Deutschland</text>
 
   <text x="88" y="286" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1" fill="#ffffff">Legales Internet-TV</text>
-  <text x="88" y="356" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1" fill="#e4e4e7">Technik, Geräte &amp; Ratgeber</text>
+  <text x="88" y="356" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1" fill="url(#orangeGrad)">Filme, Serien &amp; Technik DE</text>
 
-  <text x="88" y="432" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" fill="#a1a1aa">Bandbreiten-Rechner · Geräte-Check · IPTV-Diagnose · Transparente Methodik</text>
+  <text x="88" y="432" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" fill="#c4c4cf">TMDB Live-Highlights · Bandbreiten-Rechner · Geräte-Check · Diagnose</text>
 
-  <rect x="88" y="492" width="310" height="46" rx="12" fill="#ffffff"/>
-  <text x="243" y="522" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#050506">regulariptv.com</text>
+  <rect x="88" y="492" width="310" height="48" rx="12" fill="url(#orangeGrad)"/>
+  <text x="243" y="523" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#09090b">regulariptv.com</text>
 </svg>

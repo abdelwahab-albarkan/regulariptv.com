@@ -14,6 +14,7 @@ import {
 import { buildMetadata } from "@/lib/seo/metadata";
 import { TOPIC_HUBS } from "@/config/hubs";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { TmdbCinemaShowcase } from "@/components/sections/TmdbCinemaShowcase";
 import { TrustSection } from "@/components/sections/TrustSection";
 import { DeviceCompatibilityGrid } from "@/components/sections/DeviceCompatibilityGrid";
 import { HomeSeoAuthoritySection } from "@/components/sections/HomeSeoAuthoritySection";
@@ -58,22 +59,19 @@ const HOME_FAQS: FaqItem[] = [
 export default function HomePage() {
   return (
     <>
-      {/* 1. HERO — Single primary H1 targeting "IPTV Deutschland" */}
+      {/* 1. LUXURY HERO + LIVE TMDB MOVIES & SERIES CINEMA SHOWCASE */}
       <HeroSection
-        badge="Unabhängiges Technik- & Verbraucherportal DE"
+        badge="RegularIPTV · Premium Internet-TV & Kino-Guide DE"
         title="IPTV Deutschland: Legales Internet-TV, Technik & unabhängige Ratgeber"
-        subtitle="Klare Orientierung für modernes Fernsehen über das Internet in Deutschland: Gerätekompatibilität, Router- und Heimnetz-Optimierung, Fehlerdiagnose sowie verständliche Grundlagen ohne Werbeversprechen."
+        subtitle="Klare Orientierung für modernes 4K-Fernsehen über das Internet in Deutschland: aktuelle Film- & Serien-Highlights, Gerätekompatibilität, Router-Optimierung und sofortige Fehlerdiagnose."
         primaryCta={{ label: "Themen-Hubs entdecken", href: "#themen-hubs" }}
         secondaryCta={{ label: "Anbieterkriterien ansehen", href: "/vergleich" }}
         highlights={[
-          "Ausschließlich legale & lizenzierte Streaming-Wege",
+          "Live TMDB Film- & Serien-Trends für Deutschland",
           "Praxiswissen für Smart-TV, Fire TV, Apple TV & FRITZ!Box",
-          "Transparente Methodik ohne erfundene Bewertungen",
+          "Transparente Methodik & 100 % legale Streaming-Wege",
         ]}
-        heroImage={{
-          src: "/images/hero/hero-main.webp",
-          alt: "Modernes Internet-TV und Wohnzimmer-Streaming in Deutschland",
-        }}
+        showcaseSlot={<TmdbCinemaShowcase />}
       />
 
       {/* 2. EDITORIAL INTRODUCTION — Purpose & Scope */}

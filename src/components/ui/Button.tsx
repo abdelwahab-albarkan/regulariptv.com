@@ -7,15 +7,15 @@ type Size = "sm" | "md" | "lg";
 
 const variantStyles: Record<Variant, string> = {
   primary:
-    "bg-[var(--accent-primary)] text-[var(--accent-primary-fg)] hover:bg-[var(--accent-primary-hover)] shadow-sm hover:-translate-y-0.5",
+    "bg-[var(--accent-primary)] text-[var(--accent-primary-fg)] hover:bg-[var(--accent-primary-hover)] shadow-[var(--shadow-glow)] hover:-translate-y-0.5",
   secondary:
     "bg-[var(--bg-elevated)] text-[var(--fg-primary)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-subtle)] hover:-translate-y-0.5",
   outline:
-    "bg-transparent text-[var(--fg-primary)] border border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]",
+    "bg-transparent text-[var(--fg-primary)] border border-[var(--border-strong)] hover:bg-[var(--accent-primary-soft)]",
   ghost:
     "bg-transparent text-[var(--fg-secondary)] hover:text-[var(--fg-primary)] hover:bg-[var(--bg-elevated)]",
   whatsapp:
-    "bg-[var(--accent-primary)] text-[var(--accent-primary-fg)] hover:bg-[var(--accent-primary-hover)] shadow-sm hover:-translate-y-0.5",
+    "bg-[var(--accent-primary)] text-[var(--accent-primary-fg)] hover:bg-[var(--accent-primary-hover)] shadow-[var(--shadow-glow)] hover:-translate-y-0.5",
 };
 
 const sizeStyles: Record<Size, string> = {
