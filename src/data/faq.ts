@@ -56,10 +56,10 @@ export const FAQ_ITEMS: FaqItem[] = [
       "Häufig steht die HDMI-Bildausgabe ab Werk auf 60 Hz, während deutsches Fernsehen im 50-Hz-Standard (25/50 fps) produziert wird. Das Umstellen auf 50 Hz bzw. das Aktivieren von „An Bildrate anpassen“ (z. B. auf dem Apple TV 4K) behebt diese Mikroruckler in den meisten Fällen.",
   },
   {
-    category: "Verträge & Transparenz",
-    question: "Warum werden auf diesem Portal aktuell noch keine konkreten Euro-Anbieterpreise genannt?",
+    category: "Verträge & Preise",
+    question: "Welche Paketlaufzeiten und Account-Optionen stehen zur Auswahl?",
     answer:
-      "Wir veröffentlichen ausschließlich vollständig quellenverifizierte Tarif- und Leistungsinformationen. Da sich Aktionspreise, Senderlisten und Laufzeitbedingungen im deutschen Markt häufig ändern, stellen wir derzeit zunächst die objektiven Tarifstrukturen, Kostenfaktoren und unsere offene Bewertungsmatrix bereit, bis ein laufend geprüfter Anbieterdatensatz integriert ist.",
+      "Auf unserer Preisseite stehen übersichtliche Laufzeiten für 3, 6 und 12 Monate jeweils für 1, 2, 3 oder 4 Accounts zur Verfügung — inklusive der Möglichkeit, vorab unverbindlich einen Testzugang per WhatsApp anzufragen.",
   },
   {
     category: "Verträge & Transparenz",

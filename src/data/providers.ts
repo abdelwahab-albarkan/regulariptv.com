@@ -85,67 +85,75 @@ export const PROVIDER_COMPARISON_ENTRIES: ProviderComparisonEntry[] = [
   },
 ];
 
-export interface PricingTierTemplate {
-  id: string;
+export type AccountCount = 1 | 2 | 3 | 4;
+
+export interface PricingPlan {
+  id: "3m" | "6m" | "12m";
+  months: 3 | 6 | 12;
   name: string;
+  badge?: string;
   subtitle: string;
-  monthlyLabel: string;
-  yearlyLabel: string;
   highlighted?: boolean;
-  ctaLabel: string;
-  ctaHref: string;
+  prices: Record<AccountCount, number>;
   features: string[];
-  disclaimer: string;
 }
 
-export const PRICING_TIER_TEMPLATES: PricingTierTemplate[] = [
+export const PRICING_PLANS: PricingPlan[] = [
   {
-    id: "basis",
-    name: "Basis-Orientierung",
-    subtitle: "Für Einsteiger und Zweitgeräte",
-    monthlyLabel: "Tarifdaten folgen",
-    yearlyLabel: "Tarifdaten folgen",
-    ctaLabel: "Kriterien vergleichen",
-    ctaHref: "/vergleich",
+    id: "3m",
+    months: 3,
+    name: "3 Monate",
+    subtitle: "Flexibler Einstieg zum Ausprobieren",
+    prices: {
+      1: 39.99,
+      2: 59.99,
+      3: 79.99,
+      4: 99.99,
+    },
     features: [
-      "Überblick über legale Grundversorgung & Mediatheken",
-      "Checkliste für vorhandene Smart-TV-Apps",
-      "Bandbreiten-Orientierung für SD/HD-Streams",
-      "Keine langfristige Vertragsbindung erforderlich",
+      "HD, Full-HD & 4K/UHD-Unterstützung",
+      "Smart-TV, Fire TV, Apple TV, Android & Mobil",
+      "Persönliche Einrichtungs-Hilfe per WhatsApp",
+      "Schnelle Aktivierung ohne komplizierte Verträge",
     ],
-    disclaimer: "Strukturvorlage — verbindliche Preise erst nach Anbieter-Verifizierung.",
   },
   {
-    id: "komfort",
-    name: "Komfort-Streaming",
-    subtitle: "Typische Haushalts-Anforderungen",
-    monthlyLabel: "Tarifdaten folgen",
-    yearlyLabel: "Tarifdaten folgen",
+    id: "6m",
+    months: 6,
+    name: "6 Monate",
+    badge: "Beliebte Mitte",
+    subtitle: "Ausgewogene Laufzeit für Haushalte",
+    prices: {
+      1: 56.99,
+      2: 84.99,
+      3: 109.99,
+      4: 134.99,
+    },
+    features: [
+      "HD, Full-HD & 4K/UHD-Unterstützung",
+      "Kompatibel mit allen gängigen TV- & Box-Systemen",
+      "Heimnetz- & 50-Hz-Optimierung inklusive Support",
+      "Attraktiver Vorteil gegenüber dem 3-Monats-Paket",
+    ],
+  },
+  {
+    id: "12m",
+    months: 12,
+    name: "12 Monate",
+    badge: "Beste Wahl",
+    subtitle: "Maximaler Preisvorteil pro Monat",
     highlighted: true,
-    ctaLabel: "Anbieterstruktur ansehen",
-    ctaHref: "/vergleich",
+    prices: {
+      1: 79.99,
+      2: 119.99,
+      3: 149.99,
+      4: 179.99,
+    },
     features: [
-      "Vergleich von HD-Optionen und parallelen Streams",
-      "Übersicht zu Cloud-Aufnahme & Restart-Funktionen",
-      "Geräte-Check für Wohnzimmer & mobile Nutzung",
-      "Transparenter Fokus auf monatliche Kündbarkeit",
+      "HD, Full-HD & 4K/UHD-Unterstützung",
+      "Volle Multi-Geräte-Kompatibilität (1–4 Accounts)",
+      "Priorisierter WhatsApp- & E-Mail-Support",
+      "Günstigster effektiver Monatspreis aller Pakete",
     ],
-    disclaimer: "Strukturvorlage — keine unbestätigten Preis- oder Leistungsversprechen.",
-  },
-  {
-    id: "familie",
-    name: "Multi-Screen & UHD",
-    subtitle: "Für mehrere parallele Nutzer im Haushalt",
-    monthlyLabel: "Tarifdaten folgen",
-    yearlyLabel: "Tarifdaten folgen",
-    ctaLabel: "Beratung anfragen",
-    ctaHref: "/kontakt",
-    features: [
-      "Planung für mehrere gleichzeitige HD-/UHD-Streams",
-      "Heimnetzwerk- und Router-Empfehlungen",
-      "Überblick zu offiziellen Familien- & Zusatzpaketen",
-      "Hardware-Kompatibilitätsprüfung vorab",
-    ],
-    disclaimer: "Strukturvorlage — exakte Konditionen werden nach Datenprüfung gepflegt.",
   },
 ];

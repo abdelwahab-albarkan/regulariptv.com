@@ -82,14 +82,14 @@ export default function PreisePage() {
 
           <Card elevated className="p-5 sm:p-6 space-y-2">
             <h2 className="text-base font-bold text-[var(--fg-primary)]">
-              Transparenzhinweis zu Euro-Preisen auf dieser Seite
+              Transparente Laufzeit- &amp; Zahlungsübersicht
             </h2>
             <p className="text-xs sm:text-sm text-[var(--fg-secondary)] leading-relaxed">
-              <strong>Aktueller Datenstatus:</strong> Auf dieser Seite werden bewusst
-              keine geschätzten oder veralteten Euro-Einzelpreise für konkrete Anbieter
-              eingeblendet. Sobald ein laufend quellenverifizierter Tarifdatensatz
-              eingebunden wird, kennzeichnen wir Prüfdatum, regulären Folgepreis und
-              eventuelle Affiliate-Links transparent.
+              Alle oben gezeigten Pakete (3, 6 und 12 Monate für 1 bis 4 Accounts)
+              sind klar strukturiert und ohne versteckte Zusatzgebühren ausgewiesen.
+              Bei Fragen zu Geräten, Einrichtung oder Zahlungsmethoden (PayPal,
+              Kreditkarte, MoneyGram) erreichen Sie uns jederzeit direkt per WhatsApp
+              oder über unser Kontaktformular.
             </p>
           </Card>
         </Container>
