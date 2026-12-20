@@ -3,6 +3,7 @@ import "./globals.css";
 import { siteConfig, isLaunchIdentityConfigured } from "@/config/site";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { FloatingWhatsAppButton } from "@/components/layout/FloatingWhatsAppButton";
 import {
   JsonLd,
   buildOrganizationSchema,
@@ -67,6 +68,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <FloatingWhatsAppButton />
       </body>
     </html>
   );

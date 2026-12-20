@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, ShieldCheck, Tv } from "lucide-react";
+import { Mail, MessageCircle, ShieldCheck, Tv } from "lucide-react";
 import { FOOTER_COLUMNS } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 import { Container } from "@/components/ui/Container";
@@ -42,6 +42,22 @@ export function Footer() {
                   </a>
                 </span>
               </p>
+              {siteConfig.contact.whatsappNumber && (
+                <p className="flex items-center gap-2 text-xs text-[var(--fg-muted)]">
+                  <MessageCircle className="h-3.5 w-3.5 shrink-0 text-[#25D366]" />
+                  <span>
+                    WhatsApp:{" "}
+                    <a
+                      href={`https://wa.me/${siteConfig.contact.whatsappNumber.replace(/[^\d]/g, "")}?text=${encodeURIComponent(siteConfig.contact.whatsappDefaultMessage)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 hover:text-[var(--fg-primary)]"
+                    >
+                      {siteConfig.contact.phone || siteConfig.contact.whatsappNumber}
+                    </a>
+                  </span>
+                </p>
+              )}
             </div>
           </div>
 
