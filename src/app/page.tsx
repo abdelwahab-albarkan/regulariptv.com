@@ -64,7 +64,7 @@ export default function HomePage() {
         badge="RegularIPTV · Premium Internet-TV & Kino-Guide DE"
         title="IPTV Deutschland: Legales Internet-TV, Technik & unabhängige Ratgeber"
         subtitle="Klare Orientierung für modernes 4K-Fernsehen über das Internet in Deutschland: aktuelle Film- & Serien-Highlights, Gerätekompatibilität, Router-Optimierung und sofortige Fehlerdiagnose."
-        primaryCta={{ label: "Themen-Hubs entdecken", href: "#themen-hubs" }}
+        primaryCta={{ label: "Pakete & Preise ansehen", href: "#preise" }}
         secondaryCta={{ label: "Anbieterkriterien ansehen", href: "/vergleich" }}
         highlights={[
           "Live TMDB Film- & Serien-Trends für Deutschland",
@@ -74,7 +74,10 @@ export default function HomePage() {
         showcaseSlot={<TmdbCinemaShowcase />}
       />
 
-      {/* 2. EDITORIAL INTRODUCTION — Purpose & Scope */}
+      {/* 2. PRICING PLANS — Directly beneath TMDB Movies & Series Showcase */}
+      <PricingSection />
+
+      {/* 3. EDITORIAL INTRODUCTION — Purpose & Scope */}
       <Section id="einfuehrung">
         <Container>
           <div className="mx-auto max-w-3xl text-center space-y-4">
@@ -351,10 +354,9 @@ export default function HomePage() {
         </Container>
       </Section>
 
-      {/* 8. TRUST, COMPARISON FRAMEWORK & TRANSPARENT TARIFF MODELS */}
+      {/* 8. TRUST & COMPARISON FRAMEWORK */}
       <TrustSection />
       <ProviderComparisonTable compact />
-      <PricingSection />
 
       {/* 9. TRANSPARENT TESTIMONIALS SLOT (Empty until real verified reviews exist) */}
       <TestimonialsSection />
