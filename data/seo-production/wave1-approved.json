@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-19T20:30:33.286Z",
+  "sourceAuditAt": "2026-12-19T20:23:02.211Z",
+  "indexable": false,
+  "note": "Approved Wave 1 pages for immediate German editorial production. Indexing remains disabled until manual approval.",
+  "count": 4,
+  "pages": [
+    {
+      "slug": "live-tv-online",
+      "url": "/themen/live-tv-online",
+      "primaryKeyword": "live tv online",
+      "intent": "informational",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 5400,
+      "keywordDifficulty": 62,
+      "cpc": 1.84,
+      "supportingKeywords": [
+        "live to tv",
+        "live tv",
+        "lives tv",
+        "ntv live tv",
+        "n-tv live"
+      ],
+      "requiredVerification": [
+        "original_editorial_research"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-approved",
+      "editorialFile": "src/content/wave1/live-tv-online.ts"
+    },
+    {
+      "slug": "internet-tv",
+      "url": "/themen/internet-tv",
+      "primaryKeyword": "internet tv",
+      "intent": "informational",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 3600,
+      "keywordDifficulty": 35,
+      "cpc": 4.73,
+      "supportingKeywords": [
+        "n tv",
+        "n-tv",
+        "tv-l",
+        "tv p",
+        "internet tv anbieter"
+      ],
+      "requiredVerification": [
+        "original_editorial_research"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-approved",
+      "editorialFile": "src/content/wave1/internet-tv.ts"
+    },
+    {
+      "slug": "live-tv-ueber-internet",
+      "url": "/themen/live-tv-ueber-internet",
+      "primaryKeyword": "live tv über internet",
+      "intent": "informational",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 1600,
+      "keywordDifficulty": 58,
+      "cpc": 2.27,
+      "supportingKeywords": [
+        "live to tv",
+        "live tv",
+        "lives tv",
+        "ntv live tv",
+        "n-tv live"
+      ],
+      "requiredVerification": [
+        "original_editorial_research"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-approved",
+      "editorialFile": "src/content/wave1/live-tv-ueber-internet.ts"
+    },
+    {
+      "slug": "fernsehen-ohne-sat-schuessel-und-kabel",
+      "url": "/themen/fernsehen-ohne-sat-schuessel-und-kabel",
+      "primaryKeyword": "fernsehen ohne sat schüssel und kabel",
+      "intent": "informational",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 880,
+      "keywordDifficulty": 0,
+      "cpc": 1.08,
+      "supportingKeywords": [
+        "sat kabel",
+        "kabel fernsehen",
+        "fernseher ohne kabel",
+        "sat 1 fernsehen",
+        "kabel deutschland fernsehen"
+      ],
+      "requiredVerification": [
+        "original_editorial_research"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-approved",
+      "editorialFile": "src/content/wave1/fernsehen-ohne-sat-schuessel-und-kabel.ts"
+    }
+  ]
+}

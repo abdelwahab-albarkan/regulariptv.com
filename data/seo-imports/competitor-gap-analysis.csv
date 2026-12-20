@@ -1,0 +1,477 @@
+keyword,intent,competitor_domain,opportunity_notes,priority
+waipu tv,navigational,iptv-anbieter.info,"Vol=450000, KD=10, CompRank=#24, ETV=1883",high
+tv,informational,iptv-anbieter.info,"Vol=301000, KD=100, CompRank=#31, ETV=1046",medium
+iptv,commercial,iptv-anbieter.info,"Vol=74000, KD=19, CompRank=#4, ETV=1379",high
+iptvs,informational,iptv-anbieter.info,"Vol=74000, KD=13, CompRank=#1, ETV=0",high
+magenta tv sticks,informational,iptv-anbieter.info,"Vol=27100, KD=0, CompRank=#4, ETV=0",high
+tv v s,informational,iptv-anbieter.info,"Vol=27100, KD=14, CompRank=#10, ETV=0",high
+tv versus,informational,iptv-anbieter.info,"Vol=27100, KD=7, CompRank=#11, ETV=0",high
+tv vs,informational,iptv-anbieter.info,"Vol=27100, KD=9, CompRank=#11, ETV=0",high
+iptv smarters pro,transactional,iptv-anbieter.info,"Vol=22200, KD=0, CompRank=#5, ETV=503",high
+live.tv stream,navigational,iptv-anbieter.info,"Vol=22200, KD=57, CompRank=#22, ETV=5",medium
+streaming,informational,iptv-anbieter.info,"Vol=18100, KD=56, CompRank=#16, ETV=23",medium
+waipu tv kosten,commercial,iptv-anbieter.info,"Vol=18100, KD=18, CompRank=#15, ETV=28",high
+freevee tv,navigational,iptv-anbieter.info,"Vol=14800, KD=9, CompRank=#21, ETV=2",high
+i p tv,transactional,iptv-anbieter.info,"Vol=14800, KD=14, CompRank=#5, ETV=2",high
+iptv smart iptv,commercial,iptv-anbieter.info,"Vol=14800, KD=6, CompRank=#9, ETV=0",high
+iptv-iptv,commercial,iptv-anbieter.info,"Vol=14800, KD=9, CompRank=#12, ETV=0",high
+streamen dienste,informational,iptv-anbieter.info,"Vol=14800, KD=43, CompRank=#13, ETV=0",high
+streaming dienste,informational,iptv-anbieter.info,"Vol=14800, KD=22, CompRank=#17, ETV=20",high
+streamt,informational,iptv-anbieter.info,"Vol=14800, KD=35, CompRank=#40, ETV=4",high
+telekom magenta tv,navigational,iptv-anbieter.info,"Vol=14800, KD=48, CompRank=#64, ETV=4",medium
+apple tv kosten,commercial,iptv-anbieter.info,"Vol=12100, KD=34, CompRank=#14, ETV=44",high
+magenta tv one,transactional,iptv-anbieter.info,"Vol=12100, KD=16, CompRank=#16, ETV=25",high
+o2 tv,navigational,iptv-anbieter.info,"Vol=12100, KD=0, CompRank=#3, ETV=611",high
+pluto tv darts,informational,iptv-anbieter.info,"Vol=12100, KD=0, CompRank=#40, ETV=24",high
+tv o2,navigational,iptv-anbieter.info,"Vol=12100, KD=28, CompRank=#21, ETV=0",high
+tv streaming,informational,iptv-anbieter.info,"Vol=12100, KD=29, CompRank=#6, ETV=10",high
+tv streams,informational,iptv-anbieter.info,"Vol=12100, KD=50, CompRank=#17, ETV=1",medium
+tv t v,informational,iptv-anbieter.info,"Vol=12100, KD=100, CompRank=#34, ETV=0",medium
+tv tv,informational,iptv-anbieter.info,"Vol=12100, KD=100, CompRank=#35, ETV=1",medium
+tv-streaming,informational,iptv-anbieter.info,"Vol=12100, KD=25, CompRank=#5, ETV=0",high
+webtv-tv,navigational,iptv-anbieter.info,"Vol=12100, KD=14, CompRank=#4, ETV=0",high
+anbieter iptv,commercial,iptv-anbieter.info,"Vol=9900, KD=22, CompRank=#5, ETV=10",high
+iptv anbieter,commercial,iptv-anbieter.info,"Vol=9900, KD=10, CompRank=#10, ETV=44",high
+iptv kaufen,transactional,iptv-anbieter.info,"Vol=9900, KD=6, CompRank=#20, ETV=38",high
+iptv-anbieter,commercial,iptv-anbieter.info,"Vol=9900, KD=11, CompRank=#13, ETV=1",high
+magenta tv one 2 generation,transactional,iptv-anbieter.info,"Vol=9900, KD=8, CompRank=#15, ETV=23",high
+vodafone tv,navigational,iptv-anbieter.info,"Vol=9900, KD=9, CompRank=#76, ETV=3",high
+was kostet magenta tv,commercial,iptv-anbieter.info,"Vol=9900, KD=21, CompRank=#17, ETV=19",high
+deutsch streamen,informational,iptv-anbieter.info,"Vol=8100, KD=51, CompRank=#12, ETV=3",medium
+google tv streamer,navigational,iptv-anbieter.info,"Vol=8100, KD=19, CompRank=#10, ETV=68",high
+sky stream box,navigational,iptv-anbieter.info,"Vol=8100, KD=9, CompRank=#32, ETV=16",high
+sky streaming box,navigational,iptv-anbieter.info,"Vol=8100, KD=14, CompRank=#44, ETV=0",high
+tv streams kostenlos,informational,iptv-anbieter.info,"Vol=8100, KD=50, CompRank=#42, ETV=0",medium
+1&1 tv,navigational,iptv-anbieter.info,"Vol=6600, KD=46, CompRank=#14, ETV=44",medium
+fernsehen internet,informational,iptv-anbieter.info,"Vol=6600, KD=32, CompRank=#30, ETV=1",high
+fernsehen über internet,informational,iptv-anbieter.info,"Vol=6600, KD=37, CompRank=#28, ETV=7",high
+fernsehn im internet,informational,iptv-anbieter.info,"Vol=6600, KD=36, CompRank=#28, ETV=0",high
+magentatv login,navigational,iptv-anbieter.info,"Vol=6600, KD=14, CompRank=#24, ETV=26",high
+waipu tv box,transactional,iptv-anbieter.info,"Vol=6600, KD=0, CompRank=#47, ETV=3",high
+über internet fernsehen,informational,iptv-anbieter.info,"Vol=6600, KD=37, CompRank=#28, ETV=0",high
+free popular iptv playlist,informational,iptv-anbieter.info,"Vol=5400, KD=20, CompRank=#18, ETV=14",high
+gigatv,commercial,iptv-anbieter.info,"Vol=5400, KD=24, CompRank=#38, ETV=1",high
+internet tv live,informational,iptv-anbieter.info,"Vol=5400, KD=50, CompRank=#18, ETV=1",medium
+iptv smarters,commercial,iptv-anbieter.info,"Vol=5400, KD=0, CompRank=#6, ETV=91",high
+magenta tv stream,informational,iptv-anbieter.info,"Vol=5400, KD=35, CompRank=#17, ETV=11",high
+magenta tv streaming,navigational,iptv-anbieter.info,"Vol=5400, KD=32, CompRank=#16, ETV=4",high
+magenta tv-streaming,commercial,iptv-anbieter.info,"Vol=5400, KD=37, CompRank=#16, ETV=0",high
+magentatv streamen,informational,iptv-anbieter.info,"Vol=5400, KD=38, CompRank=#24, ETV=0",high
+sky stream,informational,iptv-anbieter.info,"Vol=5400, KD=50, CompRank=#23, ETV=7",medium
+sky streaming,informational,iptv-anbieter.info,"Vol=5400, KD=60, CompRank=#29, ETV=4",medium
+vodafone gigatv,commercial,iptv-anbieter.info,"Vol=5400, KD=47, CompRank=#35, ETV=1",medium
+1und1 tv,navigational,iptv-anbieter.info,"Vol=4400, KD=46, CompRank=#14, ETV=23",medium
+1und1tv,navigational,iptv-anbieter.info,"Vol=4400, KD=10, CompRank=#5, ETV=16",high
+giga tv home box,transactional,iptv-anbieter.info,"Vol=4400, KD=1, CompRank=#13, ETV=3",high
+gigatv home box,navigational,iptv-anbieter.info,"Vol=4400, KD=2, CompRank=#15, ETV=21",high
+google tv streamer 4k,transactional,iptv-anbieter.info,"Vol=4400, KD=19, CompRank=#24, ETV=9",high
+iptv in germany,informational,iptv-anbieter.info,"Vol=4400, KD=3, CompRank=#5, ETV=62",high
+magenta tv tarife,commercial,iptv-anbieter.info,"Vol=4400, KD=0, CompRank=#3, ETV=177",high
+magentatv probeabo,navigational,iptv-anbieter.info,"Vol=4400, KD=24, CompRank=#35, ETV=2",high
+vodafone kabel tv,commercial,iptv-anbieter.info,"Vol=4400, KD=53, CompRank=#34, ETV=1",medium
+vodafone kabel-tv,commercial,iptv-anbieter.info,"Vol=4400, KD=40, CompRank=#35, ETV=0",high
+app iptv,transactional,iptv-anbieter.info,"Vol=3600, KD=1, CompRank=#6, ETV=2",high
+application iptv,navigational,iptv-anbieter.info,"Vol=3600, KD=6, CompRank=#15, ETV=0",high
+fernsehen mit vodafone,informational,iptv-anbieter.info,"Vol=3600, KD=100, CompRank=#16, ETV=0",medium
+fernsehen online,informational,iptv-anbieter.info,"Vol=3600, KD=86, CompRank=#24, ETV=6",medium
+fernsehen vodafon,navigational,iptv-anbieter.info,"Vol=3600, KD=27, CompRank=#17, ETV=0",high
+fernsehen vodafone,informational,iptv-anbieter.info,"Vol=3600, KD=100, CompRank=#16, ETV=0",medium
+internet fernsehen,informational,iptv-anbieter.info,"Vol=3600, KD=48, CompRank=#17, ETV=8",medium
+internet tv,informational,iptv-anbieter.info,"Vol=3600, KD=35, CompRank=#20, ETV=9",high
+internet/tv,informational,iptv-anbieter.info,"Vol=3600, KD=47, CompRank=#14, ETV=0",medium
+internetfernsehen,informational,iptv-anbieter.info,"Vol=3600, KD=15, CompRank=#7, ETV=3",high
+ip-tv app,transactional,iptv-anbieter.info,"Vol=3600, KD=1, CompRank=#6, ETV=0",high
+iptv app,transactional,iptv-anbieter.info,"Vol=3600, KD=0, CompRank=#5, ETV=55",high
+iptv apps,commercial,iptv-anbieter.info,"Vol=3600, KD=0, CompRank=#2, ETV=55",high
+iptv player,transactional,iptv-anbieter.info,"Vol=3600, KD=2, CompRank=#3, ETV=163",high
+magenta stick,transactional,iptv-anbieter.info,"Vol=3600, KD=2, CompRank=#4, ETV=102",high
+magenta tv senderliste,navigational,iptv-anbieter.info,"Vol=3600, KD=19, CompRank=#7, ETV=21",high
+magenta tv smart stream,informational,iptv-anbieter.info,"Vol=3600, KD=15, CompRank=#23, ETV=6",high
+magentatv senderliste,navigational,iptv-anbieter.info,"Vol=3600, KD=19, CompRank=#6, ETV=5",high
+pluto tv kosten,commercial,iptv-anbieter.info,"Vol=3600, KD=15, CompRank=#12, ETV=0",high
+sky tv,navigational,iptv-anbieter.info,"Vol=3600, KD=42, CompRank=#16, ETV=16",high
+telekom tv,navigational,iptv-anbieter.info,"Vol=3600, KD=44, CompRank=#38, ETV=5",high
+tv & internet,informational,iptv-anbieter.info,"Vol=3600, KD=36, CompRank=#21, ETV=0",high
+vodafone fernsehen,commercial,iptv-anbieter.info,"Vol=3600, KD=100, CompRank=#18, ETV=6",medium
+waipu tv erfahrungsberichte,informational,iptv-anbieter.info,"Vol=3600, KD=0, CompRank=#8, ETV=2",high
+wie funktioniert waipu tv,informational,iptv-anbieter.info,"Vol=3600, KD=11, CompRank=#8, ETV=16",high
+fernsehen über internet kosten,informational,iptv-anbieter.info,"Vol=2900, KD=62, CompRank=#61, ETV=0",medium
+iptv deutschland,commercial,iptv-anbieter.info,"Vol=2900, KD=11, CompRank=#14, ETV=33",high
+iptv germany,commercial,iptv-anbieter.info,"Vol=2900, KD=28, CompRank=#14, ETV=26",high
+iptv smart players,transactional,iptv-anbieter.info,"Vol=2900, KD=12, CompRank=#16, ETV=0",high
+iptvdeutschland,informational,iptv-anbieter.info,"Vol=2900, KD=28, CompRank=#7, ETV=0",high
+kabelanschluss vodafone,navigational,iptv-anbieter.info,"Vol=2900, KD=100, CompRank=#33, ETV=4",medium
+live stream tv,informational,iptv-anbieter.info,"Vol=2900, KD=72, CompRank=#15, ETV=1",medium
+magenta mega stream,informational,iptv-anbieter.info,"Vol=2900, KD=10, CompRank=#3, ETV=103",high
+magenta stream,informational,iptv-anbieter.info,"Vol=2900, KD=49, CompRank=#14, ETV=7",medium
+magenta tv megastream,informational,iptv-anbieter.info,"Vol=2900, KD=9, CompRank=#3, ETV=103",high
+magenta tv preise,commercial,iptv-anbieter.info,"Vol=2900, KD=28, CompRank=#14, ETV=6",high
+magentatv preis,commercial,iptv-anbieter.info,"Vol=2900, KD=0, CompRank=#35, ETV=0",high
+o2tv,navigational,iptv-anbieter.info,"Vol=2900, KD=22, CompRank=#23, ETV=12",high
+save tv,informational,iptv-anbieter.info,"Vol=2900, KD=0, CompRank=#22, ETV=6",high
+stream free,informational,iptv-anbieter.info,"Vol=2900, KD=30, CompRank=#29, ETV=2",high
+stream tv,informational,iptv-anbieter.info,"Vol=2900, KD=54, CompRank=#10, ETV=7",medium
+streaming free,informational,iptv-anbieter.info,"Vol=2900, KD=29, CompRank=#40, ETV=1",high
+streaming tv,informational,iptv-anbieter.info,"Vol=2900, KD=16, CompRank=#2, ETV=35",high
+tv in streaming,informational,iptv-anbieter.info,"Vol=2900, KD=33, CompRank=#8, ETV=1",high
+vodafon kabelanschluss,navigational,iptv-anbieter.info,"Vol=2900, KD=30, CompRank=#22, ETV=0",high
+magenta,informational,verivox.de,"Vol=135000, KD=83, CompRank=#35, ETV=135",medium
+wowtv,navigational,verivox.de,"Vol=110000, KD=27, CompRank=#27, ETV=136",high
+haftpflichtversicherung,commercial,verivox.de,"Vol=74000, KD=36, CompRank=#11, ETV=276",high
+haftpflichtversicherungen,commercial,verivox.de,"Vol=74000, KD=36, CompRank=#6, ETV=3",high
+zattoo,informational,verivox.de,"Vol=74000, KD=45, CompRank=#7, ETV=298",high
+handymitvertrag,transactional,verivox.de,"Vol=60500, KD=38, CompRank=#43, ETV=0",high
+kabelfernsehen,informational,verivox.de,"Vol=60500, KD=38, CompRank=#5, ETV=857",high
+privatversicherung,commercial,verivox.de,"Vol=60500, KD=54, CompRank=#42, ETV=1",medium
+waipu,informational,verivox.de,"Vol=60500, KD=9, CompRank=#10, ETV=168",high
+waipu tv angebote,commercial,verivox.de,"Vol=60500, KD=23, CompRank=#32, ETV=27",high
+waipu.tv angebote,commercial,verivox.de,"Vol=60500, KD=13, CompRank=#32, ETV=2",high
+hausratversicherung,commercial,verivox.de,"Vol=49500, KD=29, CompRank=#22, ETV=154",high
+magenta tv wm,navigational,verivox.de,"Vol=49500, KD=18, CompRank=#41, ETV=59",high
+kreditvergleich,commercial,verivox.de,"Vol=40500, KD=58, CompRank=#4, ETV=862",medium
+online tv tv,informational,verivox.de,"Vol=40500, KD=35, CompRank=#14, ETV=0",high
+tv online,informational,verivox.de,"Vol=40500, KD=100, CompRank=#17, ETV=70",medium
+tv onlíne,informational,verivox.de,"Vol=40500, KD=56, CompRank=#9, ETV=0",medium
+check24 kreditvergleich,commercial,verivox.de,"Vol=27100, KD=28, CompRank=#46, ETV=9",high
+magenta tv angebot,commercial,verivox.de,"Vol=27100, KD=18, CompRank=#10, ETV=22",high
+magenta tv angebote,commercial,verivox.de,"Vol=27100, KD=28, CompRank=#10, ETV=147",high
+rtl stream kosten,commercial,verivox.de,"Vol=27100, KD=42, CompRank=#5, ETV=3",high
+joyn tv,navigational,verivox.de,"Vol=22200, KD=31, CompRank=#4, ETV=617",high
+kabel deutschland,navigational,verivox.de,"Vol=22200, KD=29, CompRank=#4, ETV=378",high
+rtl streaming,informational,verivox.de,"Vol=22200, KD=8, CompRank=#7, ETV=7",high
+digitales fernsehen,informational,verivox.de,"Vol=18100, KD=49, CompRank=#61, ETV=0",medium
+freenet tv,informational,verivox.de,"Vol=18100, KD=30, CompRank=#3, ETV=610",high
+kabel vodafone,transactional,verivox.de,"Vol=18100, KD=35, CompRank=#5, ETV=32",high
+vodafone kabel,transactional,verivox.de,"Vol=18100, KD=50, CompRank=#6, ETV=271",medium
+waipu tv kostenlos,informational,verivox.de,"Vol=18100, KD=3, CompRank=#15, ETV=23",high
+magenta telekom,navigational,verivox.de,"Vol=14800, KD=81, CompRank=#19, ETV=17",medium
+private haftpflichtversicherung,commercial,verivox.de,"Vol=14800, KD=36, CompRank=#5, ETV=293",high
+streamen,informational,verivox.de,"Vol=14800, KD=31, CompRank=#40, ETV=13",high
+streamingdienste,informational,verivox.de,"Vol=14800, KD=24, CompRank=#6, ETV=17",high
+telekom magenta,navigational,verivox.de,"Vol=14800, KD=70, CompRank=#21, ETV=29",medium
+berufshaftpflichtversicherung vergleich,commercial,verivox.de,"Vol=12100, KD=0, CompRank=#2, ETV=30",high
+firmenhaftpflichtversicherung vergleich,commercial,verivox.de,"Vol=12100, KD=7, CompRank=#1, ETV=1",high
+haftpflichtversicherung hund,commercial,verivox.de,"Vol=12100, KD=23, CompRank=#6, ETV=49",high
+haftpflichtversicherung im vergleich,commercial,verivox.de,"Vol=12100, KD=36, CompRank=#2, ETV=0",high
+haftpflichtversicherung vergleich,commercial,verivox.de,"Vol=12100, KD=36, CompRank=#1, ETV=1850",high
+haftpflichtversicherungen im vergleich,commercial,verivox.de,"Vol=12100, KD=36, CompRank=#1, ETV=19",high
+haftpflichtversicherungen vergleich,commercial,verivox.de,"Vol=12100, KD=36, CompRank=#1, ETV=14",high
+hundehaftpflichtversicherung,commercial,verivox.de,"Vol=12100, KD=25, CompRank=#6, ETV=122",high
+magenta tv störungen,informational,verivox.de,"Vol=12100, KD=3, CompRank=#10, ETV=2",high
+magentatv störung,informational,verivox.de,"Vol=12100, KD=3, CompRank=#8, ETV=7",high
+magentatv-störung,informational,verivox.de,"Vol=12100, KD=3, CompRank=#7, ETV=0",high
+online kreditvergabe,commercial,verivox.de,"Vol=12100, KD=56, CompRank=#15, ETV=0",medium
+stvg,informational,verivox.de,"Vol=12100, KD=0, CompRank=#92, ETV=2",high
+vergleich gebäudehaftpflichtversicherung,commercial,verivox.de,"Vol=12100, KD=0, CompRank=#1, ETV=0",high
+vergleich haftpflichtversicherung,commercial,verivox.de,"Vol=12100, KD=36, CompRank=#1, ETV=76",high
+vodafone kabel-störung,informational,verivox.de,"Vol=12100, KD=28, CompRank=#24, ETV=0",high
+vodafone.kabel störung,informational,verivox.de,"Vol=12100, KD=28, CompRank=#24, ETV=0",high
+betriebshaftpflichtversicherung,commercial,verivox.de,"Vol=9900, KD=14, CompRank=#1, ETV=3007",high
+direktversicherung,commercial,verivox.de,"Vol=9900, KD=0, CompRank=#32, ETV=7",high
+hausratversicherung vergleich,commercial,verivox.de,"Vol=9900, KD=33, CompRank=#2, ETV=483",high
+hausratversicherungen im vergleich,commercial,verivox.de,"Vol=9900, KD=31, CompRank=#1, ETV=24",high
+hausratversicherungen vergleich,commercial,verivox.de,"Vol=9900, KD=29, CompRank=#1, ETV=0",high
+internet über kabel,informational,verivox.de,"Vol=9900, KD=16, CompRank=#5, ETV=14",high
+kabel internet,transactional,verivox.de,"Vol=9900, KD=18, CompRank=#5, ETV=168",high
+kabel-internet vodafone,commercial,verivox.de,"Vol=9900, KD=42, CompRank=#3, ETV=0",high
+kabelfernsehen störung heute,informational,verivox.de,"Vol=9900, KD=19, CompRank=#33, ETV=8",high
+kabelnetz,informational,verivox.de,"Vol=9900, KD=11, CompRank=#3, ETV=68",high
+magenta l zuhause,transactional,verivox.de,"Vol=9900, KD=0, CompRank=#2, ETV=84",high
+magenta zuhause l,transactional,verivox.de,"Vol=9900, KD=0, CompRank=#2, ETV=715",high
+privathaftpflichtversicherung,commercial,verivox.de,"Vol=9900, KD=39, CompRank=#4, ETV=169",high
+privathaftpflichtversicherungen,commercial,verivox.de,"Vol=9900, KD=37, CompRank=#1, ETV=12",high
+störung kabelfernsehen heute,informational,verivox.de,"Vol=9900, KD=29, CompRank=#20, ETV=20",high
+vergleich hausratversicherung,commercial,verivox.de,"Vol=9900, KD=29, CompRank=#2, ETV=11",high
+vergleich hausratversicherungen,commercial,verivox.de,"Vol=9900, KD=29, CompRank=#2, ETV=0",high
+vodafone internet über kabel,commercial,verivox.de,"Vol=9900, KD=32, CompRank=#5, ETV=0",high
+vodafone kabel internet,commercial,verivox.de,"Vol=9900, KD=43, CompRank=#6, ETV=150",high
+vodafone kabel-internet,commercial,verivox.de,"Vol=9900, KD=43, CompRank=#6, ETV=0",high
+berufshaftpflichtversicherung,commercial,verivox.de,"Vol=8100, KD=2, CompRank=#5, ETV=86",high
+berufshaftpflichtversicherungen,commercial,verivox.de,"Vol=8100, KD=14, CompRank=#17, ETV=0",high
+kabel deutschland störung,informational,verivox.de,"Vol=8100, KD=20, CompRank=#17, ETV=17",high
+kabelfernsehen störung aktuell,informational,verivox.de,"Vol=8100, KD=35, CompRank=#33, ETV=7",high
+kabelfernsehen störungen aktuell,informational,verivox.de,"Vol=8100, KD=39, CompRank=#17, ETV=0",high
+kfz haftpflichtversicherung,commercial,verivox.de,"Vol=8100, KD=48, CompRank=#23, ETV=12",medium
+kfz-haftpflichtversicherung,commercial,verivox.de,"Vol=8100, KD=47, CompRank=#25, ETV=3",medium
+streambox sky,navigational,verivox.de,"Vol=8100, KD=16, CompRank=#39, ETV=0",high
+vodafone störung tv,informational,verivox.de,"Vol=8100, KD=35, CompRank=#25, ETV=11",high
+internet satellitenschüssel,informational,verivox.de,"Vol=6600, KD=3, CompRank=#6, ETV=3",high
+kabelfernsehen störungen,informational,verivox.de,"Vol=6600, KD=49, CompRank=#39, ETV=0",medium
+magenta sport abo,commercial,verivox.de,"Vol=6600, KD=30, CompRank=#4, ETV=150",high
+nichtveranlagungsbescheinigung,informational,verivox.de,"Vol=6600, KD=26, CompRank=#41, ETV=6",high
+online tv,informational,verivox.de,"Vol=6600, KD=54, CompRank=#15, ETV=26",medium
+satelliten internet,informational,verivox.de,"Vol=6600, KD=23, CompRank=#12, ETV=8",high
+störung kabelfernsehen aktuell,informational,verivox.de,"Vol=6600, KD=18, CompRank=#27, ETV=0",high
+vodafon kabel fernsehen,informational,verivox.de,"Vol=6600, KD=29, CompRank=#5, ETV=0",high
+vodafone kabel fernsehen,commercial,verivox.de,"Vol=6600, KD=53, CompRank=#38, ETV=0",medium
+vodafone kabelfernsehen,commercial,verivox.de,"Vol=6600, KD=17, CompRank=#29, ETV=18",high
+wow stream,informational,verivox.de,"Vol=6600, KD=7, CompRank=#1, ETV=150",high
+wow streaming,informational,verivox.de,"Vol=6600, KD=24, CompRank=#4, ETV=143",high
+wow streams,informational,verivox.de,"Vol=6600, KD=27, CompRank=#11, ETV=0",high
+ard livestream,navigational,waipu.tv,"Vol=823000, KD=100, CompRank=#22, ETV=4920",medium
+ard livestreams,informational,waipu.tv,"Vol=823000, KD=100, CompRank=#25, ETV=1368",medium
+ard stream live,navigational,waipu.tv,"Vol=823000, KD=100, CompRank=#26, ETV=5329",medium
+live stream ard,navigational,waipu.tv,"Vol=823000, KD=100, CompRank=#27, ETV=2164",medium
+live streaming ard,informational,waipu.tv,"Vol=823000, KD=89, CompRank=#30, ETV=2984",medium
+livestream im ard,navigational,waipu.tv,"Vol=823000, KD=77, CompRank=#23, ETV=3418",medium
+live streaming zdf,navigational,waipu.tv,"Vol=673000, KD=45, CompRank=#18, ETV=0",high
+zdf im livestream,navigational,waipu.tv,"Vol=673000, KD=71, CompRank=#16, ETV=17",medium
+zdf live streamer,navigational,waipu.tv,"Vol=673000, KD=52, CompRank=#16, ETV=0",medium
+zdf livestream,navigational,waipu.tv,"Vol=673000, KD=57, CompRank=#14, ETV=5872",medium
+zdf stream live,navigational,waipu.tv,"Vol=673000, KD=59, CompRank=#17, ETV=33",medium
+livestream rtl,navigational,waipu.tv,"Vol=165000, KD=65, CompRank=#8, ETV=6",medium
+rtl live stream,navigational,waipu.tv,"Vol=165000, KD=65, CompRank=#7, ETV=1327",medium
+rtl live streamen,navigational,waipu.tv,"Vol=165000, KD=48, CompRank=#8, ETV=7",medium
+rtl livestream,navigational,waipu.tv,"Vol=165000, KD=65, CompRank=#10, ETV=396",medium
+fernseh,informational,waipu.tv,"Vol=74000, KD=97, CompRank=#5, ETV=250",medium
+better call saul tv,informational,waipu.tv,"Vol=60500, KD=20, CompRank=#14, ETV=183",high
+kostenloser livestream rtl,navigational,waipu.tv,"Vol=60500, KD=35, CompRank=#13, ETV=0",high
+live stream kostenlos rtl,informational,waipu.tv,"Vol=60500, KD=35, CompRank=#8, ETV=0",high
+live streaming wm,navigational,waipu.tv,"Vol=60500, KD=24, CompRank=#12, ETV=0",high
+mr mercedes tv series,informational,waipu.tv,"Vol=60500, KD=8, CompRank=#39, ETV=0",high
+rtl live streamen kostenlos,commercial,waipu.tv,"Vol=60500, KD=40, CompRank=#1, ETV=97",high
+tv p,informational,waipu.tv,"Vol=60500, KD=88, CompRank=#16, ETV=29",medium
+waipu tv angebot,commercial,waipu.tv,"Vol=60500, KD=23, CompRank=#1, ETV=4777",high
+waipu.tv angebot,commercial,waipu.tv,"Vol=60500, KD=23, CompRank=#1, ETV=153",high
+weltmeisterschaft live stream,informational,waipu.tv,"Vol=60500, KD=18, CompRank=#42, ETV=1",high
+wm live stream,navigational,waipu.tv,"Vol=60500, KD=21, CompRank=#16, ETV=647",high
+wm live-stream,navigational,waipu.tv,"Vol=60500, KD=29, CompRank=#16, ETV=0",high
+romance tv,informational,waipu.tv,"Vol=49500, KD=18, CompRank=#12, ETV=426",high
+rtl tv,navigational,waipu.tv,"Vol=49500, KD=100, CompRank=#17, ETV=120",medium
+ard live stream,navigational,waipu.tv,"Vol=40500, KD=52, CompRank=#57, ETV=59",medium
+ard live streaming,informational,waipu.tv,"Vol=40500, KD=82, CompRank=#22, ETV=5",medium
+ard livestream jetzt,navigational,waipu.tv,"Vol=40500, KD=100, CompRank=#27, ETV=137",medium
+streamen live,informational,waipu.tv,"Vol=40500, KD=86, CompRank=#5, ETV=0",medium
+tv online tv,informational,waipu.tv,"Vol=40500, KD=59, CompRank=#2, ETV=0",medium
+zdf neo livestream,navigational,waipu.tv,"Vol=40500, KD=33, CompRank=#19, ETV=244",high
+zdfneo livestream,navigational,waipu.tv,"Vol=40500, KD=26, CompRank=#10, ETV=18",high
+ard live tv,navigational,waipu.tv,"Vol=33100, KD=86, CompRank=#22, ETV=193",medium
+ard tv live,navigational,waipu.tv,"Vol=33100, KD=100, CompRank=#26, ETV=3",medium
+kabel 1 live,navigational,waipu.tv,"Vol=33100, KD=20, CompRank=#8, ETV=241",high
+live zdf stream,navigational,waipu.tv,"Vol=33100, KD=59, CompRank=#15, ETV=7",medium
+tv show the blacklist,informational,waipu.tv,"Vol=33100, KD=34, CompRank=#21, ETV=0",high
+waipu tv stick,transactional,waipu.tv,"Vol=33100, KD=10, CompRank=#1, ETV=9591",high
+zdf live stream,navigational,waipu.tv,"Vol=33100, KD=65, CompRank=#18, ETV=250",medium
+zdf streamen,navigational,waipu.tv,"Vol=33100, KD=15, CompRank=#35, ETV=3",high
+zdf streaming,informational,waipu.tv,"Vol=33100, KD=53, CompRank=#16, ETV=4",medium
+ard live stream kostenlos,informational,waipu.tv,"Vol=27100, KD=77, CompRank=#20, ETV=138",medium
+ard streaming,informational,waipu.tv,"Vol=27100, KD=100, CompRank=#26, ETV=0",medium
+ard streams,informational,waipu.tv,"Vol=27100, KD=100, CompRank=#18, ETV=0",medium
+das erste im livestream,navigational,waipu.tv,"Vol=27100, KD=10, CompRank=#5, ETV=29",high
+das erste live stream,informational,waipu.tv,"Vol=27100, KD=84, CompRank=#17, ETV=13",medium
+eurosport livestream,navigational,waipu.tv,"Vol=27100, KD=11, CompRank=#8, ETV=197",high
+kostenlos fernsehen,informational,waipu.tv,"Vol=27100, KD=30, CompRank=#6, ETV=161",high
+live stream sat 1,navigational,waipu.tv,"Vol=27100, KD=11, CompRank=#5, ETV=2",high
+livestream eurosport,navigational,waipu.tv,"Vol=27100, KD=16, CompRank=#11, ETV=1",high
+livestream zdf kostenlos,navigational,waipu.tv,"Vol=27100, KD=66, CompRank=#16, ETV=0",medium
+rtl stream kostenlos,informational,waipu.tv,"Vol=27100, KD=34, CompRank=#9, ETV=54",high
+rtl streamen kostenlos,informational,waipu.tv,"Vol=27100, KD=36, CompRank=#11, ETV=11",high
+sat 1 live stream,navigational,waipu.tv,"Vol=27100, KD=10, CompRank=#8, ETV=14",high
+sat 1 livestream,navigational,waipu.tv,"Vol=27100, KD=28, CompRank=#9, ETV=91",high
+sportschau-livestream,navigational,waipu.tv,"Vol=27100, KD=23, CompRank=#29, ETV=1",high
+zdf live stream kostenlos,navigational,waipu.tv,"Vol=27100, KD=62, CompRank=#14, ETV=127",medium
+zdf livestream kostenlos,navigational,waipu.tv,"Vol=27100, KD=57, CompRank=#13, ETV=72",medium
+kabel 1,navigational,waipu.tv,"Vol=22200, KD=19, CompRank=#13, ETV=68",high
+live tv streaming,informational,waipu.tv,"Vol=22200, KD=72, CompRank=#4, ETV=33",medium
+livestream vox,navigational,waipu.tv,"Vol=22200, KD=12, CompRank=#4, ETV=10",high
+rtl stream,navigational,waipu.tv,"Vol=22200, KD=71, CompRank=#90, ETV=6",medium
+rtlplus com tv login,navigational,waipu.tv,"Vol=22200, KD=22, CompRank=#73, ETV=0",high
+rtlplus.com/tv login,navigational,waipu.tv,"Vol=22200, KD=15, CompRank=#31, ETV=74",high
+stream rtl,navigational,waipu.tv,"Vol=22200, KD=64, CompRank=#9, ETV=4",medium
+vox live stream,navigational,waipu.tv,"Vol=22200, KD=10, CompRank=#6, ETV=159",high
+waipu tv start,navigational,waipu.tv,"Vol=22200, KD=23, CompRank=#1, ETV=9567",high
+zdf livestream jetzt,navigational,waipu.tv,"Vol=22200, KD=57, CompRank=#14, ETV=196",medium
+zdf-livestream jetzt,navigational,waipu.tv,"Vol=22200, KD=57, CompRank=#14, ETV=0",medium
+live stream fußball kostenlos heute,informational,waipu.tv,"Vol=18100, KD=16, CompRank=#3, ETV=55",high
+live tv zdf,navigational,waipu.tv,"Vol=18100, KD=59, CompRank=#17, ETV=0",medium
+magnum tv serie,informational,waipu.tv,"Vol=18100, KD=7, CompRank=#25, ETV=0",high
+magnum tv-serie,informational,waipu.tv,"Vol=18100, KD=9, CompRank=#23, ETV=0",high
+smackdown livestream,informational,waipu.tv,"Vol=18100, KD=46, CompRank=#11, ETV=3",medium
+tv zdf live,navigational,waipu.tv,"Vol=18100, KD=59, CompRank=#21, ETV=0",medium
+vox live streaming,navigational,waipu.tv,"Vol=18100, KD=12, CompRank=#5, ETV=0",high
+waipu angebot,commercial,waipu.tv,"Vol=18100, KD=23, CompRank=#1, ETV=2480",high
+waipu angebote,commercial,waipu.tv,"Vol=18100, KD=23, CompRank=#1, ETV=1419",high
+waipu tv kostenpflichtig,informational,waipu.tv,"Vol=18100, KD=11, CompRank=#1, ETV=0",high
+waipu tv login,navigational,waipu.tv,"Vol=18100, KD=3, CompRank=#1, ETV=5756",high
+fernsehsender,informational,waipu.tv,"Vol=14800, KD=22, CompRank=#10, ETV=47",high
+fussball im tv,informational,waipu.tv,"Vol=14800, KD=12, CompRank=#6, ETV=107",high
+fussball tv,informational,waipu.tv,"Vol=14800, KD=33, CompRank=#6, ETV=71",high
+fußball tv,informational,waipu.tv,"Vol=14800, KD=38, CompRank=#8, ETV=14",high
+nitro live stream,informational,waipu.tv,"Vol=14800, KD=18, CompRank=#3, ETV=116",high
+nitro livestream,informational,waipu.tv,"Vol=14800, KD=32, CompRank=#4, ETV=196",high
+romance tv heute,informational,waipu.tv,"Vol=14800, KD=0, CompRank=#24, ETV=75",high
+romance tv-programm heute,informational,waipu.tv,"Vol=14800, KD=0, CompRank=#24, ETV=1",high
+rtl live stream kostenlos ohne anmelden,informational,waipu.tv,"Vol=14800, KD=31, CompRank=#20, ETV=0",high
+rtl live stream kostenlos ohne anmeldung,informational,waipu.tv,"Vol=14800, KD=33, CompRank=#15, ETV=119",high
+sat.1 livestream,navigational,waipu.tv,"Vol=14800, KD=25, CompRank=#7, ETV=1",high
+sportschau.de livestream,navigational,waipu.tv,"Vol=14800, KD=20, CompRank=#45, ETV=27",high
+tv for free,informational,waipu.tv,"Vol=14800, KD=21, CompRank=#5, ETV=1",high
+zdf livestream olympia,navigational,waipu.tv,"Vol=14800, KD=1, CompRank=#47, ETV=14",high
+fussball im live stream,informational,waipu.tv,"Vol=12100, KD=54, CompRank=#19, ETV=0",medium
+live to tv,informational,telekom.de,"Vol=301000, KD=36, CompRank=#5, ETV=0",high
+magentatv,navigational,telekom.de,"Vol=165000, KD=65, CompRank=#2, ETV=16548",medium
+magenta sport,transactional,telekom.de,"Vol=90500, KD=58, CompRank=#5, ETV=795",medium
+magentasport,navigational,telekom.de,"Vol=90500, KD=56, CompRank=#5, ETV=148",medium
+program tvs,informational,telekom.de,"Vol=90500, KD=88, CompRank=#32, ETV=0",medium
+magenta tv log in,navigational,telekom.de,"Vol=60500, KD=17, CompRank=#2, ETV=12",high
+magenta.tv login,navigational,telekom.de,"Vol=60500, KD=14, CompRank=#2, ETV=31",high
+magenta tv kostenlos,informational,telekom.de,"Vol=49500, KD=37, CompRank=#1, ETV=5616",high
+tele online tv,informational,telekom.de,"Vol=40500, KD=69, CompRank=#7, ETV=0",medium
+apple tv 4k,transactional,telekom.de,"Vol=33100, KD=28, CompRank=#28, ETV=52",high
+sport tv heute,informational,telekom.de,"Vol=33100, KD=40, CompRank=#15, ETV=5",high
+tv wm heute,informational,telekom.de,"Vol=27100, KD=29, CompRank=#8, ETV=0",high
+meine magenta,informational,telekom.de,"Vol=22200, KD=51, CompRank=#1, ETV=12",medium
+meinmagenta,navigational,telekom.de,"Vol=22200, KD=35, CompRank=#1, ETV=4161",high
+rtlplus.com tv login,navigational,telekom.de,"Vol=22200, KD=19, CompRank=#6, ETV=0",high
+telekom de tv login,navigational,telekom.de,"Vol=22200, KD=18, CompRank=#2, ETV=1477",high
+digitalfernsehen,informational,telekom.de,"Vol=18100, KD=28, CompRank=#5, ETV=277",high
+fussball tv 1,informational,telekom.de,"Vol=18100, KD=11, CompRank=#10, ETV=11",high
+fussball.tv 1,navigational,telekom.de,"Vol=18100, KD=5, CompRank=#6, ETV=168",high
+magenta tv apps,transactional,telekom.de,"Vol=18100, KD=36, CompRank=#2, ETV=0",high
+fußball im livestream,informational,telekom.de,"Vol=12100, KD=71, CompRank=#26, ETV=0",medium
+livestream fussball,informational,telekom.de,"Vol=12100, KD=43, CompRank=#29, ETV=3",high
+tv fußball,informational,telekom.de,"Vol=12100, KD=37, CompRank=#3, ETV=0",high
+tv online gratis,informational,telekom.de,"Vol=12100, KD=50, CompRank=#19, ETV=72",medium
+tv stream,informational,telekom.de,"Vol=12100, KD=72, CompRank=#1, ETV=809",medium
+tvtv,informational,telekom.de,"Vol=12100, KD=100, CompRank=#34, ETV=39",medium
+wm live streamen,navigational,telekom.de,"Vol=12100, KD=22, CompRank=#4, ETV=4",high
+wm livestream,navigational,telekom.de,"Vol=12100, KD=33, CompRank=#9, ETV=117",high
+wm stream,navigational,telekom.de,"Vol=12100, KD=28, CompRank=#5, ETV=260",high
+apple kabel kopfhörer,transactional,telekom.de,"Vol=9900, KD=0, CompRank=#28, ETV=14",high
+apple ladekabel,transactional,telekom.de,"Vol=9900, KD=0, CompRank=#2, ETV=990",high
+ard live stream sportschau,informational,telekom.de,"Vol=9900, KD=18, CompRank=#16, ETV=0",high
+dsl kabel,transactional,telekom.de,"Vol=9900, KD=0, CompRank=#20, ETV=30",high
+fussball live stream,informational,telekom.de,"Vol=9900, KD=100, CompRank=#26, ETV=8",medium
+ladekabel für apple,transactional,telekom.de,"Vol=9900, KD=0, CompRank=#9, ETV=0",high
+live stream fußball,informational,telekom.de,"Vol=9900, KD=67, CompRank=#19, ETV=3",medium
+live tv stream,informational,telekom.de,"Vol=9900, KD=60, CompRank=#18, ETV=37",medium
+live tv streams,informational,telekom.de,"Vol=9900, KD=39, CompRank=#6, ETV=1",high
+live-fußball tv,informational,telekom.de,"Vol=9900, KD=8, CompRank=#25, ETV=4",high
+live-sport tv heute,informational,telekom.de,"Vol=9900, KD=48, CompRank=#15, ETV=0",medium
+magenta welche farbe,informational,telekom.de,"Vol=9900, KD=0, CompRank=#79, ETV=0",high
+cloud magenta,transactional,telekom.de,"Vol=8100, KD=12, CompRank=#3, ETV=0",high
+fussball tv1,informational,telekom.de,"Vol=8100, KD=0, CompRank=#6, ETV=82",high
+fußball tv 1,informational,telekom.de,"Vol=8100, KD=6, CompRank=#8, ETV=93",high
+google tv streamen,navigational,telekom.de,"Vol=8100, KD=22, CompRank=#8, ETV=0",high
+kabel kopfhörer apple,transactional,telekom.de,"Vol=8100, KD=0, CompRank=#18, ETV=28",high
+ladekabel iphone,transactional,telekom.de,"Vol=8100, KD=0, CompRank=#2, ETV=322",high
+live tv online,informational,telekom.de,"Vol=8100, KD=62, CompRank=#17, ETV=51",medium
+magenta app,navigational,telekom.de,"Vol=8100, KD=47, CompRank=#1, ETV=3491",medium
+magenta log in,navigational,telekom.de,"Vol=8100, KD=26, CompRank=#2, ETV=970",high
+magenta login,navigational,telekom.de,"Vol=8100, KD=28, CompRank=#1, ETV=5203",high
+magenta tv sport,navigational,telekom.de,"Vol=8100, KD=58, CompRank=#4, ETV=247",medium
+magentasport login,navigational,telekom.de,"Vol=8100, KD=35, CompRank=#2, ETV=970",high
+meinmagenta app,navigational,telekom.de,"Vol=8100, KD=21, CompRank=#1, ETV=2954",high
+tv live,informational,telekom.de,"Vol=8100, KD=100, CompRank=#23, ETV=32",medium
+tv live stream,informational,telekom.de,"Vol=8100, KD=86, CompRank=#24, ETV=14",medium
+tvs live streaming,informational,telekom.de,"Vol=8100, KD=50, CompRank=#11, ETV=0",medium
+wm spiele heute live stream,informational,telekom.de,"Vol=8100, KD=22, CompRank=#16, ETV=2",high
+wm-spiel heute live stream,informational,telekom.de,"Vol=8100, KD=18, CompRank=#9, ETV=0",high
+wm-spiele heute live-stream,informational,telekom.de,"Vol=8100, KD=0, CompRank=#6, ETV=0",high
+dfb.tv,navigational,telekom.de,"Vol=6600, KD=33, CompRank=#24, ETV=3",high
+ometv,navigational,chip.de,"Vol=1500000, KD=80, CompRank=#28, ETV=1962",medium
+tv spielfilm,informational,chip.de,"Vol=1220000, KD=31, CompRank=#8, ETV=13943",high
+heute im fernsehen,informational,chip.de,"Vol=673000, KD=88, CompRank=#47, ETV=24",medium
+abendprogramm tv heute,informational,chip.de,"Vol=301000, KD=93, CompRank=#55, ETV=0",medium
+tv 20.15 heute,informational,chip.de,"Vol=301000, KD=88, CompRank=#63, ETV=12",medium
+fernsehprogramm heute 20.15,informational,chip.de,"Vol=246000, KD=88, CompRank=#37, ETV=664",medium
+heute im tv programm 20.15,informational,chip.de,"Vol=246000, KD=88, CompRank=#43, ETV=0",medium
+apple tv,transactional,chip.de,"Vol=201000, KD=81, CompRank=#28, ETV=270",medium
+live tv ntv,navigational,chip.de,"Vol=201000, KD=43, CompRank=#24, ETV=0",high
+n-tv live,navigational,chip.de,"Vol=201000, KD=42, CompRank=#26, ETV=9",high
+ntv live tv,navigational,chip.de,"Vol=201000, KD=30, CompRank=#24, ETV=5",high
+tv mo,navigational,chip.de,"Vol=165000, KD=42, CompRank=#36, ETV=0",high
+tv programm 20.15,informational,chip.de,"Vol=165000, KD=65, CompRank=#95, ETV=306",medium
+twitch.tv,navigational,chip.de,"Vol=165000, KD=66, CompRank=#17, ETV=96",medium
+sodastream,transactional,chip.de,"Vol=135000, KD=13, CompRank=#22, ETV=337",high
+was kommt im fernsehen heute,informational,chip.de,"Vol=135000, KD=73, CompRank=#40, ETV=1",medium
+wer streamt es,informational,chip.de,"Vol=110000, KD=13, CompRank=#10, ETV=530",high
+fernseher,transactional,chip.de,"Vol=90500, KD=29, CompRank=#16, ETV=447",high
+fernsehprogramm von heute abend 20.15,informational,chip.de,"Vol=90500, KD=26, CompRank=#85, ETV=0",high
+paketverfolgung bei dhl,navigational,chip.de,"Vol=90500, KD=68, CompRank=#26, ETV=0",medium
+paketverfolgung von dhl,navigational,chip.de,"Vol=90500, KD=68, CompRank=#22, ETV=0",medium
+tvöd-tabelle 2026,informational,chip.de,"Vol=90500, KD=6, CompRank=#78, ETV=1",high
+streetview google street,navigational,chip.de,"Vol=74000, KD=28, CompRank=#13, ETV=0",high
+tvnow,navigational,chip.de,"Vol=74000, KD=0, CompRank=#16, ETV=159",high
+tvöd entgelttabelle 2026,informational,chip.de,"Vol=74000, KD=5, CompRank=#37, ETV=47",high
+tvöd rechner,navigational,chip.de,"Vol=74000, KD=2, CompRank=#25, ETV=482",high
+tvöd-rechner,informational,chip.de,"Vol=74000, KD=2, CompRank=#24, ETV=58",high
+a fire tv stick,transactional,chip.de,"Vol=60500, KD=96, CompRank=#14, ETV=0",medium
+amazon fire tv fire tv stick,transactional,chip.de,"Vol=60500, KD=8, CompRank=#8, ETV=0",high
+fernsehprogramm heute 20 15,informational,chip.de,"Vol=60500, KD=93, CompRank=#46, ETV=119",medium
+fire stick for tv,transactional,chip.de,"Vol=60500, KD=0, CompRank=#7, ETV=1150",high
+fire tv stick,transactional,chip.de,"Vol=60500, KD=47, CompRank=#17, ETV=238",medium
+mdr stream live,navigational,chip.de,"Vol=60500, KD=61, CompRank=#19, ETV=2",medium
+rtl live stream kostenlos,informational,chip.de,"Vol=60500, KD=54, CompRank=#12, ETV=152",medium
+streetview,navigational,chip.de,"Vol=60500, KD=16, CompRank=#21, ETV=91",high
+tv fire tv stick,transactional,chip.de,"Vol=60500, KD=0, CompRank=#3, ETV=0",high
+tv-programm 20:15,informational,chip.de,"Vol=60500, KD=44, CompRank=#41, ETV=0",high
+amazon fire tv stick,transactional,chip.de,"Vol=49500, KD=0, CompRank=#8, ETV=728",high
+amazons fire tv stick,transactional,chip.de,"Vol=49500, KD=0, CompRank=#6, ETV=7",high
+fire tv stick from amazon,transactional,chip.de,"Vol=49500, KD=7, CompRank=#9, ETV=0",high
+heute 20.15 uhr im tv,informational,chip.de,"Vol=49500, KD=25, CompRank=#93, ETV=0",high
+heute tv 20.15 uhr,informational,chip.de,"Vol=49500, KD=23, CompRank=#81, ETV=0",high
+this is us tv show,informational,chip.de,"Vol=49500, KD=46, CompRank=#38, ETV=0",medium
+tv heute 20.15 uhr,informational,chip.de,"Vol=49500, KD=73, CompRank=#89, ETV=15",medium
+tv programm 20:15,informational,chip.de,"Vol=49500, KD=44, CompRank=#59, ETV=63",high
+tv-programm 20 15,informational,chip.de,"Vol=49500, KD=44, CompRank=#40, ETV=0",high
+fernsehprogramm 20 15 uhr,informational,chip.de,"Vol=40500, KD=50, CompRank=#88, ETV=4",medium
+fernsehprogramm 20:15 uhr,informational,chip.de,"Vol=40500, KD=50, CompRank=#43, ETV=9",medium
+harry potter stream,informational,chip.de,"Vol=40500, KD=14, CompRank=#34, ETV=13",high
+harry potter streaming,informational,chip.de,"Vol=40500, KD=1, CompRank=#33, ETV=3",high
+hdmi kabel,transactional,chip.de,"Vol=40500, KD=0, CompRank=#18, ETV=160",high
+hdmi kabellängen,informational,chip.de,"Vol=40500, KD=0, CompRank=#22, ETV=0",high
+hdmi-kabel,transactional,chip.de,"Vol=40500, KD=0, CompRank=#20, ETV=4",high
+ntv livestream,navigational,chip.de,"Vol=40500, KD=33, CompRank=#22, ETV=164",high
+smart tv,transactional,chip.de,"Vol=40500, KD=14, CompRank=#40, ETV=25",high
+smart-tv,transactional,chip.de,"Vol=40500, KD=20, CompRank=#45, ETV=1",high
+smarte tv,transactional,chip.de,"Vol=40500, KD=20, CompRank=#12, ETV=0",high
+smartes tv,transactional,chip.de,"Vol=40500, KD=19, CompRank=#18, ETV=0",high
+65 zoll fernseher,transactional,chip.de,"Vol=33100, KD=0, CompRank=#21, ETV=89",high
+amazon.in fire tv,navigational,chip.de,"Vol=33100, KD=7, CompRank=#26, ETV=0",high
+amazons fire tv,transactional,chip.de,"Vol=33100, KD=0, CompRank=#9, ETV=0",high
+atv,informational,chip.de,"Vol=33100, KD=14, CompRank=#45, ETV=26",high
+bad tv,informational,chip.de,"Vol=33100, KD=0, CompRank=#21, ETV=208",high
+fernsehen lg,informational,chip.de,"Vol=33100, KD=20, CompRank=#45, ETV=0",high
+harry potter streamen,informational,chip.de,"Vol=33100, KD=8, CompRank=#34, ETV=17",high
+heute 20 15 im tv,informational,chip.de,"Vol=33100, KD=47, CompRank=#42, ETV=0",medium
+heute 20.15 im fernsehen,informational,chip.de,"Vol=33100, KD=50, CompRank=#37, ETV=0",medium
+heute abend im tv 20.15,informational,chip.de,"Vol=33100, KD=88, CompRank=#36, ETV=0",medium
+lan-kabel,transactional,chip.de,"Vol=33100, KD=0, CompRank=#10, ETV=22",high
+lg fernseher,transactional,chip.de,"Vol=33100, KD=14, CompRank=#42, ETV=21",high
+livestream olympia,navigational,chip.de,"Vol=33100, KD=13, CompRank=#11, ETV=31",high
+tv programm jetzt,informational,computerbild.de,"Vol=450000, KD=73, CompRank=#36, ETV=1325",medium
+tvöd,informational,computerbild.de,"Vol=201000, KD=44, CompRank=#43, ETV=422",high
+pluto tv,navigational,computerbild.de,"Vol=135000, KD=16, CompRank=#9, ETV=527",high
+servus tv,navigational,computerbild.de,"Vol=74000, KD=20, CompRank=#21, ETV=228",high
+streamcloud,informational,computerbild.de,"Vol=74000, KD=5, CompRank=#9, ETV=615",high
+was heute abend im fernsehen kommt,informational,computerbild.de,"Vol=60500, KD=88, CompRank=#24, ETV=0",medium
+fernseher mit 55 zoll,transactional,computerbild.de,"Vol=33100, KD=0, CompRank=#41, ETV=0",high
+rakuten tv,navigational,computerbild.de,"Vol=33100, KD=18, CompRank=#11, ETV=128",high
+55 zoll fernseher,transactional,computerbild.de,"Vol=27100, KD=0, CompRank=#33, ETV=24",high
+75 zoll fernseher,transactional,computerbild.de,"Vol=27100, KD=0, CompRank=#36, ETV=22",high
+fernsehen 65 zoll,transactional,computerbild.de,"Vol=27100, KD=0, CompRank=#29, ETV=0",high
+fernseher 65 zoll,transactional,computerbild.de,"Vol=27100, KD=0, CompRank=#42, ETV=13",high
+fernsehgeräte 55 zoll,transactional,computerbild.de,"Vol=27100, KD=0, CompRank=#14, ETV=2",high
+fernsehgeräte von samsung,transactional,computerbild.de,"Vol=27100, KD=5, CompRank=#25, ETV=0",high
+game of thrones stream,informational,computerbild.de,"Vol=27100, KD=18, CompRank=#41, ETV=12",high
+game of thrones streamen,informational,computerbild.de,"Vol=27100, KD=14, CompRank=#26, ETV=1",high
+game of thrones streaming,informational,computerbild.de,"Vol=27100, KD=19, CompRank=#45, ETV=1",high
+games of thrones streamen,navigational,computerbild.de,"Vol=27100, KD=12, CompRank=#25, ETV=2",high
+got stream,informational,computerbild.de,"Vol=27100, KD=22, CompRank=#56, ETV=1",high
+got streamen,informational,computerbild.de,"Vol=27100, KD=14, CompRank=#23, ETV=2",high
+live stream zdf kostenlos,navigational,computerbild.de,"Vol=27100, KD=57, CompRank=#53, ETV=0",medium
+livestream ard kostenlos,transactional,computerbild.de,"Vol=27100, KD=70, CompRank=#44, ETV=0",medium
+mtv,informational,computerbild.de,"Vol=27100, KD=31, CompRank=#51, ETV=19",high
+mtv mtv,navigational,computerbild.de,"Vol=27100, KD=34, CompRank=#41, ETV=0",high
+rtl kostenlos streamen,informational,computerbild.de,"Vol=27100, KD=30, CompRank=#60, ETV=2",high
+samsung fernseher,transactional,computerbild.de,"Vol=27100, KD=6, CompRank=#31, ETV=38",high
+samsung fernsehgeräte,transactional,computerbild.de,"Vol=27100, KD=5, CompRank=#34, ETV=0",high
+40 zoll fernseher,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#30, ETV=12",high
+40 zoll fernsehgeräte,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#28, ETV=0",high
+50 zoll fernseher,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#34, ETV=13",high
+fernsehen 40 zoll,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#28, ETV=1",high
+fernseher 40 zoll,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#31, ETV=13",high
+fernseher mit 40 zoll,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#27, ETV=0",high
+fernseher mit 50 zoll,transactional,computerbild.de,"Vol=22200, KD=0, CompRank=#39, ETV=0",high
+samsung tv,transactional,computerbild.de,"Vol=22200, KD=13, CompRank=#31, ETV=30",high

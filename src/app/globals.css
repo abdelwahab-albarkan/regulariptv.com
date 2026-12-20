@@ -1,26 +1,157 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Luxury Monochrome Design System — Noir & Blanc
+ * Pure Obsidian Dark Mode (default) + Gallery White Light Mode.
+ */
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #050506;
+  --bg-surface: #0c0c0e;
+  --bg-elevated: #141417;
+  --bg-subtle: #1e1e23;
+  --border-subtle: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.28);
+
+  --fg-primary: #ffffff;
+  --fg-secondary: #b4b4be;
+  --fg-muted: #7c7c88;
+
+  --accent-primary: #ffffff;
+  --accent-primary-hover: #e4e4e7;
+  --accent-primary-fg: #050506;
+  --accent-secondary: #d4d4d8;
+  --accent-secondary-soft: rgba(255, 255, 255, 0.08);
+  --accent-primary-soft: rgba(255, 255, 255, 0.1);
+
+  --status-success: #e4e4e7;
+  --status-warning: #d4d4d8;
+  --status-danger: #f87171;
+
+  --shadow-card: 0 18px 40px -18px rgba(0, 0, 0, 0.9);
+  --shadow-glow: 0 0 70px -20px rgba(255, 255, 255, 0.12);
+
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #ffffff;
+  --bg-surface: #fafafa;
+  --bg-elevated: #f3f3f5;
+  --bg-subtle: #e6e6eb;
+  --border-subtle: rgba(10, 10, 14, 0.13);
+  --border-strong: rgba(10, 10, 14, 0.28);
+
+  --fg-primary: #09090b;
+  --fg-secondary: #3f3f46;
+  --fg-muted: #71717a;
+
+  --accent-primary: #09090b;
+  --accent-primary-hover: #27272a;
+  --accent-primary-fg: #ffffff;
+  --accent-secondary: #27272a;
+  --accent-secondary-soft: rgba(9, 9, 11, 0.06);
+  --accent-primary-soft: rgba(9, 9, 11, 0.08);
+
+  --status-success: #18181b;
+  --status-warning: #3f3f46;
+  --status-danger: #dc2626;
+
+  --shadow-card: 0 12px 28px -14px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 50px -20px rgba(0, 0, 0, 0.08);
+
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-subtle: var(--bg-subtle);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --color-fg-primary: var(--fg-primary);
+  --color-fg-secondary: var(--fg-secondary);
+  --color-fg-muted: var(--fg-muted);
+
+  --color-accent: var(--accent-primary);
+  --color-accent-hover: var(--accent-primary-hover);
+  --color-accent-fg: var(--accent-primary-fg);
+  --color-sky: var(--accent-secondary);
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--fg-primary);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* Prevent color-fade flash when switching Dark <-> Light mode */
+.theme-switching,
+.theme-switching * {
+  transition: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+/* Architectural Monochrome Spotlight */
+.hero-spotlight {
+  background-image:
+    radial-gradient(ellipse 65% 45% at 50% -12%, rgba(255, 255, 255, 0.1), transparent 70%),
+    radial-gradient(ellipse 40% 35% at 85% 12%, rgba(255, 255, 255, 0.04), transparent 65%);
+}
+
+[data-theme="light"] .hero-spotlight {
+  background-image:
+    radial-gradient(ellipse 65% 45% at 50% -12%, rgba(0, 0, 0, 0.06), transparent 70%);
+}
+
+.surface-grid {
+  background-image:
+    linear-gradient(to right, var(--border-subtle) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-subtle) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }

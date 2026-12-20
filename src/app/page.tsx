@@ -1,103 +1,375 @@
 import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  BookOpen,
+  Compass,
+  Cpu,
+  Gauge,
+  Layers,
+  ShieldCheck,
+  SlidersHorizontal,
+  Wrench,
+} from "lucide-react";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { TOPIC_HUBS } from "@/config/hubs";
+import { HeroSection } from "@/components/sections/HeroSection";
+import { TrustSection } from "@/components/sections/TrustSection";
+import { DeviceCompatibilityGrid } from "@/components/sections/DeviceCompatibilityGrid";
+import { HomeSeoAuthoritySection } from "@/components/sections/HomeSeoAuthoritySection";
+import { ProviderComparisonTable } from "@/components/sections/ProviderComparisonTable";
+import { PricingSection } from "@/components/sections/PricingSection";
+import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
+import { FaqAccordion } from "@/components/sections/FaqAccordion";
+import { WhatsAppCta } from "@/components/sections/WhatsAppCta";
+import { Container, Section } from "@/components/ui/Container";
+import { Card } from "@/components/ui/Card";
+import { Badge } from "@/components/ui/Badge";
+import { ButtonLink } from "@/components/ui/Button";
+import { BLOG_ARTICLES, INSTALLATION_GUIDES } from "@/data/guides";
+import type { FaqItem } from "@/lib/seo/json-ld";
 
-export default function Home() {
+export const metadata = buildMetadata({ path: "/" });
+
+/** Homepage-exclusive FAQs — zero overlap with /faq */
+const HOME_FAQS: FaqItem[] = [
+  {
+    question: "Für wen ist dieses Informationsportal zu IPTV in Deutschland gedacht?",
+    answer:
+      "Das Portal richtet sich an Verbraucherinnen und Verbraucher in Deutschland, die legales Internet-TV verstehen, kompatible Endgeräte prüfen, ihr Heimnetz optimieren oder nach dem Wegfall des Nebenkostenprivilegs sachlich vergleichen möchten.",
+  },
+  {
+    question: "Unterscheidet das Portal zwischen anbietergebundenem IPTV und OTT-Apps?",
+    answer:
+      "Ja. Wir erklären beide Übertragungswege klar getrennt: geschlossenes IPTV im Paket eines Internetanbieters sowie anbieterunabhängige OTT-Apps für Smart-TVs, Streaming-Boxen, Smartphones und Webbrowser.",
+  },
+  {
+    question: "Wo finde ich konkrete Hilfe bei Ruckeln, Tonversatz oder WLAN-Problemen?",
+    answer:
+      "Unsere beiden spezialisierten Themen-Hubs zu IPTV-Fehlerbehebung sowie Netzwerk & Router führen Schritt für Schritt durch Diagnose, 5-GHz-WLAN, LAN-Checks, 50-Hz-Einstellungen und Audio-Sync.",
+  },
+  {
+    question: "Werden auf dieser Website eigene TV-Abonnements verkauft?",
+    answer:
+      "Nein. Dieses Portal dient als unabhängige Informations- und Vergleichsplattform rund um legale TV-Streaming-Lösungen und offizielle Hardware in Deutschland.",
+  },
+];
+
+export default function HomePage() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <>
+      {/* 1. HERO — Single primary H1 targeting "IPTV Deutschland" */}
+      <HeroSection
+        badge="Unabhängiges Technik- & Verbraucherportal DE"
+        title="IPTV Deutschland: Legales Internet-TV, Technik & unabhängige Ratgeber"
+        subtitle="Klare Orientierung für modernes Fernsehen über das Internet in Deutschland: Gerätekompatibilität, Router- und Heimnetz-Optimierung, Fehlerdiagnose sowie verständliche Grundlagen ohne Werbeversprechen."
+        primaryCta={{ label: "Themen-Hubs entdecken", href: "#themen-hubs" }}
+        secondaryCta={{ label: "Anbieterkriterien ansehen", href: "/vergleich" }}
+        highlights={[
+          "Ausschließlich legale & lizenzierte Streaming-Wege",
+          "Praxiswissen für Smart-TV, Fire TV, Apple TV & FRITZ!Box",
+          "Transparente Methodik ohne erfundene Bewertungen",
+        ]}
+        heroImage={{
+          src: "/images/hero/hero-main.webp",
+          alt: "Modernes Internet-TV und Wohnzimmer-Streaming in Deutschland",
+        }}
+      />
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      {/* 2. EDITORIAL INTRODUCTION — Purpose & Scope */}
+      <Section id="einfuehrung">
+        <Container>
+          <div className="mx-auto max-w-3xl text-center space-y-4">
+            <Badge variant="default">
+              <Compass className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Aufbau &amp; Nutzen des Portals</span>
+            </Badge>
+            <h2 className="text-2xl font-bold tracking-tight text-[var(--fg-primary)] sm:text-3xl">
+              Wobei dieses Portal für Internet-TV in Deutschland hilft
+            </h2>
+            <p className="text-sm sm:text-base text-[var(--fg-secondary)] leading-relaxed">
+              Der Wechsel von Kabel- oder Satellitenfernsehen auf Internet-TV wirft im
+              Alltag konkrete Fragen auf: Welche Bandbreite braucht ein Haushalt? Welche
+              offiziellen Apps laufen auf Samsung, LG, Fire TV oder Apple TV? Und wie
+              lassen sich Buffering, Bildaussetzer oder Tonversatz dauerhaft lösen?
+              Unsere redaktionell kuratierten Themen-Hubs, Anleitungen und Ratgeber
+              beantworten diese Fragen strukturiert und ohne Fachjargon.
+            </p>
+          </div>
+
+          {/* Interactive Differentiation Toolkit Strip */}
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "Bandbreiten-Rechner",
+                desc: "Parallele HD/UHD-Streams, WLAN-Verlust & Homeoffice realistisch kalkulieren.",
+                href: "/geraete#bandbreiten-rechner",
+                icon: Gauge,
+                cta: "Rechner öffnen",
+              },
+              {
+                title: "Geräte-Kompatibilität",
+                desc: "Samsung, LG, Android TV, Fire TV & Apple TV auf offizielle Stores & 50 Hz prüfen.",
+                href: "/geraete#geraete-check",
+                icon: Cpu,
+                cta: "Gerät prüfen",
+              },
+              {
+                title: "Diagnose-Assistent",
+                desc: "Ruckeln, schwarzes Bild, Tonversatz oder EPG-Fehler in 2 Klicks eingrenzen.",
+                href: "/hub/iptv-probleme-loesen#diagnose-assistent",
+                icon: Wrench,
+                cta: "Diagnose starten",
+              },
+              {
+                title: "Empfangsweg-Vergleich",
+                desc: "OTT, Kombi-IPTV, DVB-T2 HD & Satellit nach Wohnsituation und Leitung abwägen.",
+                href: "/vergleich#empfangsweg-vergleich",
+                icon: SlidersHorizontal,
+                cta: "Empfangsweg wählen",
+              },
+            ].map((tool) => {
+              const Icon = tool.icon;
+              return (
+                <Link key={tool.href} href={tool.href} className="group block">
+                  <Card interactive className="h-full p-5 flex flex-col justify-between gap-4">
+                    <div className="space-y-2">
+                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]">
+                        <Icon className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      <h3 className="text-base font-semibold text-[var(--fg-primary)] group-hover:opacity-80 transition-opacity">
+                        {tool.title}
+                      </h3>
+                      <p className="text-xs text-[var(--fg-secondary)] leading-relaxed">
+                        {tool.desc}
+                      </p>
+                    </div>
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--fg-primary)]">
+                      {tool.cta} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </span>
+                  </Card>
+                </Link>
+              );
+            })}
+          </div>
+        </Container>
+      </Section>
+
+      {/* 3. FOUR CORE TOPIC HUBS — Focused Architecture */}
+      <Section id="themen-hubs" tinted>
+        <Container>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div className="max-w-2xl">
+              <Badge variant="accent" className="mb-3">
+                <Layers className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>4 zentrale Themen-Hubs</span>
+              </Badge>
+              <h2 className="text-2xl font-bold tracking-tight text-[var(--fg-primary)] sm:text-3xl">
+                Fehlerbehebung, Heimnetz &amp; Endgeräte gezielt vertiefen
+              </h2>
+            </div>
+            <ButtonLink href="/ratgeber" variant="secondary" size="sm">
+              Alle Ratgeber ansehen
+            </ButtonLink>
+          </div>
+
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {TOPIC_HUBS.map((hub) => (
+              <Link key={hub.slug} href={hub.url} className="group block">
+                <Card
+                  interactive
+                  className="h-full overflow-hidden p-0 flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="relative aspect-[16/8] w-full overflow-hidden border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
+                      <Image
+                        src={hub.imageUrl}
+                        alt={hub.name}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                    </div>
+                    <div className="p-6 pb-2">
+                      <Badge variant="default" className="mb-2.5">
+                        {hub.shortLabel}
+                      </Badge>
+                      <h3 className="text-lg font-bold text-[var(--fg-primary)] group-hover:opacity-80 transition-opacity">
+                        {hub.h1}
+                      </h3>
+                      <p className="mt-2 text-sm text-[var(--fg-secondary)] leading-relaxed">
+                        {hub.description}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="px-6 pb-6 pt-4">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--fg-primary)]">
+                      Themen-Hub lesen <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </div>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </Section>
+
+      {/* 4. SMART TV & DEVICE COMPATIBILITY + BANDWIDTH */}
+      <DeviceCompatibilityGrid showBandwidth />
+
+      {/* 5. STREAMING TECHNOLOGY & RECEPTION COMPARISON */}
+      <HomeSeoAuthoritySection />
+
+      {/* 6. INSTALLATION & CONFIGURATION GUIDES (3 Guides) */}
+      <Section id="anleitungen-uebersicht">
+        <Container>
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <Badge variant="default" className="mb-3">
+                Schritt-für-Schritt-Praxis
+              </Badge>
+              <h2 className="text-2xl font-bold tracking-tight text-[var(--fg-primary)] sm:text-3xl">
+                Installations- und Einrichtungsanleitungen
+              </h2>
+            </div>
+            <Link
+              href="/anleitungen"
+              className="text-sm font-semibold text-[var(--fg-primary)] hover:opacity-80"
+            >
+              Alle Anleitungen öffnen →
+            </Link>
+          </div>
+
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
+            {INSTALLATION_GUIDES.map((guide) => (
+              <Link
+                key={guide.slug}
+                href={`/anleitungen/${guide.slug}`}
+                className="group block"
+              >
+                <Card
+                  interactive
+                  className="h-full flex flex-col justify-between overflow-hidden p-0"
+                >
+                  <div>
+                    <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
+                      <Image
+                        src={guide.imageUrl}
+                        alt={guide.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <div className="p-5 pb-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--fg-muted)]">
+                        <Wrench className="h-3.5 w-3.5" aria-hidden="true" />
+                        {guide.category} · {guide.readingTime}
+                      </span>
+                      <h3 className="mt-2 text-base font-semibold text-[var(--fg-primary)] group-hover:opacity-80 transition-opacity">
+                        {guide.title}
+                      </h3>
+                      <p className="mt-2 text-xs sm:text-sm text-[var(--fg-secondary)]">
+                        {guide.description}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="px-5 pb-5 pt-3">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--fg-primary)]">
+                      Anleitung lesen <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </div>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </Section>
+
+      {/* 7. EDITORIAL GUIDES & FOUNDATIONAL ARTICLES (6 Ratgeber Articles) */}
+      <Section id="ratgeber-uebersicht" tinted>
+        <Container>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div className="max-w-2xl">
+              <Badge variant="accent" className="mb-3">
+                <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Redaktionelle Ratgeber</span>
+              </Badge>
+              <h2 className="text-2xl font-bold tracking-tight text-[var(--fg-primary)] sm:text-3xl">
+                Grundlagen, Empfangswege &amp; Hardware-Kaufberatung
+              </h2>
+            </div>
+            <Link
+              href="/ratgeber"
+              className="text-sm font-semibold text-[var(--fg-primary)] hover:opacity-80"
+            >
+              Zur Ratgeber-Übersicht →
+            </Link>
+          </div>
+
+          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {BLOG_ARTICLES.map((article) => (
+              <Link
+                key={article.slug}
+                href={`/ratgeber/${article.slug}`}
+                className="group block"
+              >
+                <Card
+                  interactive
+                  className="h-full flex flex-col justify-between overflow-hidden p-0"
+                >
+                  <div>
+                    <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
+                      <Image
+                        src={article.imageUrl}
+                        alt={article.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <div className="p-5 pb-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--fg-muted)]">
+                        <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                        {article.category} · {article.readingTime}
+                      </span>
+                      <h3 className="mt-2 text-base font-semibold text-[var(--fg-primary)] group-hover:opacity-80 transition-opacity">
+                        {article.h1}
+                      </h3>
+                      <p className="mt-2 text-xs sm:text-sm text-[var(--fg-secondary)] line-clamp-2">
+                        {article.description}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="px-5 pb-5 pt-3">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--fg-primary)]">
+                      Ratgeber öffnen <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </div>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </Section>
+
+      {/* 8. TRUST, COMPARISON FRAMEWORK & TRANSPARENT TARIFF MODELS */}
+      <TrustSection />
+      <ProviderComparisonTable compact />
+      <PricingSection />
+
+      {/* 9. TRANSPARENT TESTIMONIALS SLOT (Empty until real verified reviews exist) */}
+      <TestimonialsSection />
+
+      {/* 10. GENUINE GERMAN FAQ */}
+      <FaqAccordion
+        items={HOME_FAQS}
+        title="Häufige Fragen zum Portal & zu legalem Internet-TV"
+        subtitle="Weitere Antworten zu Technik, Recht und Geräten finden Sie auf unserer FAQ-Seite."
+      />
+
+      {/* 11. CONTACT / SUPPORT CTA */}
+      <WhatsAppCta />
+    </>
   );
 }

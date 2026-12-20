@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-19T20:15:21.475Z",
+  "filesFound": [
+    "germany-keywords-master.csv",
+    "germany-competitors.csv",
+    "germany-keyword-clusters.csv",
+    "germany-1000-pages-blueprint.csv",
+    "competitor-top-pages.csv",
+    "competitor-gap-analysis.csv"
+  ],
+  "filesMissing": [],
+  "schemaErrors": [],
+  "duplicateKeywords": [],
+  "cannibalizationIssues": [],
+  "intentSummary": {
+    "informational": 1286,
+    "commercial": 338,
+    "transactional": 227,
+    "navigational": 1195
+  },
+  "stagedPagesCount": 1000,
+  "flaggedForReviewCount": 0
+}

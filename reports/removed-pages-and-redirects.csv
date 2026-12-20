@@ -1,0 +1,16 @@
+removed_url,action,destination_url,reason
+/themen/internet-tv,301_redirect,/ratgeber/internet-tv,Wave 1 foundational guide relocated into clean /ratgeber/ silo
+/themen/live-tv-online,301_redirect,/ratgeber/live-tv-online,Wave 1 foundational guide relocated into clean /ratgeber/ silo
+/themen/live-tv-ueber-internet,301_redirect,/ratgeber/live-tv-ueber-internet,Wave 1 foundational guide relocated into clean /ratgeber/ silo
+/themen/fernsehen-ohne-sat-schuessel-und-kabel,301_redirect,/ratgeber/fernsehen-ohne-sat-schuessel-und-kabel,Wave 1 foundational guide relocated into clean /ratgeber/ silo
+/themen,301_redirect,/ratgeber,Catalog directory replaced by focused editorial /ratgeber hub
+/hub/iptv-buffering-und-ruckeln,301_redirect,/hub/iptv-probleme-loesen,Consolidated into deep IPTV troubleshooting hub
+/hub/iptv-bild-und-tonprobleme,301_redirect,/hub/iptv-probleme-loesen,Consolidated into deep IPTV troubleshooting hub
+/hub/iptv-epg-und-senderlisten,301_redirect,/hub/iptv-probleme-loesen,Consolidated into deep IPTV troubleshooting hub
+/hub/iptv-installation-und-einrichtung,301_redirect,/anleitungen,Consolidated into /anleitungen setup hub
+/hub/internet-tv-und-streaming-grundlagen,301_redirect,/ratgeber,Consolidated into /ratgeber editorial hub
+/hub/iptv-auf-fire-tv-stick,301_redirect,/hub/iptv-auf-streaming-geraeten,Consolidated into external streaming devices hub
+/hub/iptv-auf-android-tv,301_redirect,/hub/iptv-auf-streaming-geraeten,Consolidated into external streaming devices hub
+/hub/iptv-auf-apple-tv,301_redirect,/hub/iptv-auf-streaming-geraeten,Consolidated into external streaming devices hub
+/katalog,404_not_found,,Removed external TMDB catalog page (never indexed; no equivalent replacement)
+/themen/[996-removed-catalog-slugs],404_not_found,,Removed 996 staged noindex troubleshooting/matrix pages (archived in archive/seo-research/; intentionally return 404 instead of redirecting to /)

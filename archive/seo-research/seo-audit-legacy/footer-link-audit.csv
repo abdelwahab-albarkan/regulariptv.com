@@ -1,0 +1,27 @@
+footer_column,anchor_label,target_url,route_valid,indexation_status
+Themen-Hubs & Fehlerhilfe,IPTV Probleme lösen,/hub/iptv-probleme-loesen,true,indexable
+Themen-Hubs & Fehlerhilfe,Buffering & Ruckeln beheben,/hub/iptv-buffering-und-ruckeln,true,indexable
+Themen-Hubs & Fehlerhilfe,Netzwerk & Router optimieren,/hub/iptv-netzwerk-und-router,true,indexable
+Themen-Hubs & Fehlerhilfe,Bild- & Tonprobleme lösen,/hub/iptv-bild-und-tonprobleme,true,indexable
+Themen-Hubs & Fehlerhilfe,EPG & Senderlisten,/hub/iptv-epg-und-senderlisten,true,indexable
+Themen-Hubs & Fehlerhilfe,Internet-TV Grundlagen,/hub/internet-tv-und-streaming-grundlagen,true,indexable
+Geräte & Einrichtung,IPTV auf Smart TVs,/hub/iptv-auf-smart-tvs,true,indexable
+Geräte & Einrichtung,IPTV auf Fire TV Stick,/hub/iptv-auf-fire-tv-stick,true,indexable
+Geräte & Einrichtung,IPTV auf Android & Google TV,/hub/iptv-auf-android-tv,true,indexable
+Geräte & Einrichtung,IPTV auf Apple TV & iOS,/hub/iptv-auf-apple-tv,true,indexable
+Geräte & Einrichtung,Installation & Einrichtung,/hub/iptv-installation-und-einrichtung,true,indexable
+Geräte & Einrichtung,Gerätekompatibilität,/geraete,true,indexable
+Wissen & Portal,Startseite,/,true,indexable
+Wissen & Portal,Anbietervergleich,/vergleich,true,indexable
+Wissen & Portal,Pakete & Preise,/preise,true,indexable
+Wissen & Portal,Filme & Serien Katalog,/katalog,true,indexable
+Wissen & Portal,Installationsanleitungen,/anleitungen,true,indexable
+Wissen & Portal,Ratgeber & Blog,/ratgeber,true,indexable
+Wissen & Portal,Häufige Fragen (FAQ),/faq,true,indexable
+Wissen & Portal,Themen-Verzeichnis,/themen,true,noindex_staged
+Unternehmen & Rechtliches,Über uns & Methodik,/ueber-uns,true,indexable
+Unternehmen & Rechtliches,Kontakt & Beratung,/kontakt,true,indexable
+Unternehmen & Rechtliches,Rechtliche Übersicht,/rechtliches,true,indexable
+Unternehmen & Rechtliches,Impressum,/impressum,true,noindex_legal
+Unternehmen & Rechtliches,Datenschutzerklärung,/datenschutz,true,noindex_legal
+Unternehmen & Rechtliches,Allgemeine Nutzungshinweise,/agb,true,noindex_legal

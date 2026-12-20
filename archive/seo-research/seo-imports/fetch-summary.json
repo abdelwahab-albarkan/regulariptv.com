@@ -1,0 +1,190 @@
+{
+  "fetchedAt": "2026-12-19T20:13:03.173Z",
+  "totalCostUsd": 0.7824,
+  "budgetCapUsd": 2.5,
+  "counts": {
+    "masterKeywords": 3046,
+    "competitors": 40,
+    "clusters": 9,
+    "blueprintPages": 1000,
+    "competitorTopPages": 267,
+    "gapOpportunities": 476
+  },
+  "topCompetitors": [
+    {
+      "domain": "iptv-anbieter.info",
+      "authority_score": "1153",
+      "estimated_traffic": "2281",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 11.3, Median Pos: 9, Visibility: 4.85"
+    },
+    {
+      "domain": "verivox.de",
+      "authority_score": "931",
+      "estimated_traffic": "2272",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 6.9, Median Pos: 5, Visibility: 5.70"
+    },
+    {
+      "domain": "waipu.tv",
+      "authority_score": "868",
+      "estimated_traffic": "193443",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 3.6, Median Pos: 2, Visibility: 6.70"
+    },
+    {
+      "domain": "telekom.de",
+      "authority_score": "839",
+      "estimated_traffic": "897",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 6.8, Median Pos: 5, Visibility: 4.60"
+    },
+    {
+      "domain": "chip.de",
+      "authority_score": "834",
+      "estimated_traffic": "140",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 16.6, Median Pos: 8, Visibility: 2.65"
+    },
+    {
+      "domain": "computerbild.de",
+      "authority_score": "764",
+      "estimated_traffic": "2570",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 23.6, Median Pos: 22, Visibility: 0.60"
+    },
+    {
+      "domain": "dslweb.de",
+      "authority_score": "737",
+      "estimated_traffic": "6107",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 18.1, Median Pos: 16, Visibility: 1.80"
+    },
+    {
+      "domain": "zattoo.com",
+      "authority_score": "630",
+      "estimated_traffic": "11657",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 10.0, Median Pos: 5, Visibility: 3.05"
+    },
+    {
+      "domain": "trusted.de",
+      "authority_score": "493",
+      "estimated_traffic": "20",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 29.6, Median Pos: 22, Visibility: 0.30"
+    },
+    {
+      "domain": "teltarif.de",
+      "authority_score": "482",
+      "estimated_traffic": "1482",
+      "primary_focus": "Intersections: 0/18",
+      "notes": "Avg Pos: 39.8, Median Pos: 29, Visibility: 0.15"
+    }
+  ],
+  "costLog": [
+    {
+      "label": "keyword_ideas:batch-core-iptv",
+      "endpoint": "dataforseo_labs/google/keyword_ideas/live",
+      "cost": 0.132,
+      "status": 20000
+    },
+    {
+      "label": "keyword_ideas:batch-commercial",
+      "endpoint": "dataforseo_labs/google/keyword_ideas/live",
+      "cost": 0.132,
+      "status": 20000
+    },
+    {
+      "label": "keyword_ideas:batch-providers-alt",
+      "endpoint": "dataforseo_labs/google/keyword_ideas/live",
+      "cost": 0.132,
+      "status": 20000
+    },
+    {
+      "label": "keyword_ideas:batch-hardware",
+      "endpoint": "dataforseo_labs/google/keyword_ideas/live",
+      "cost": 0.132,
+      "status": 20000
+    },
+    {
+      "label": "serp:iptv deutschland",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:iptv anbieter vergleich",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:internet tv anbieter",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:fernsehen über internet",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:tv streaming vergleich",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:live tv app deutschland",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:kabel tv alternative",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:iptv smart tv",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:iptv legal deutschland",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:beste tv streaming app",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:internet fernsehen kosten",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "serp:fernsehen ohne kabelanschluss",
+      "endpoint": "serp/google/organic/live/regular",
+      "cost": 0.004,
+      "status": 20000
+    },
+    {
+      "label": "ranked_keywords:google.com",
+      "endpoint": "dataforseo_labs/google/ranked_keywords/live",
+      "cost": 0.03,
+      "status": 20000
+    }
+  ],
+  "competitorFetchCostUsd": 0.1764
+}

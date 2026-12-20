@@ -1,0 +1,673 @@
+{
+  "generatedAt": "2026-12-19T20:30:33.290Z",
+  "sourceAuditAt": "2026-12-19T20:23:02.211Z",
+  "indexable": false,
+  "note": "Core German IPTV/Internet-TV pages awaiting verified provider, pricing, device, or legal research before editorial production. Excludes 111 manual-review, 37 merge, and 820 rejected records (preserved in original files).",
+  "count": 28,
+  "pages": [
+    {
+      "slug": "iptv",
+      "url": "/themen/iptv",
+      "primaryKeyword": "iptv",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 74000,
+      "keywordDifficulty": 19,
+      "cpc": 4.41,
+      "supportingKeywords": [
+        "smart iptv",
+        "iptv kaufen",
+        "iptv anbieter",
+        "iptv smarters",
+        "iptv german"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "magenta-tv-kostenlos",
+      "url": "/themen/magenta-tv-kostenlos",
+      "primaryKeyword": "magenta tv kostenlos",
+      "intent": "informational",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 49500,
+      "keywordDifficulty": 37,
+      "cpc": 2.11,
+      "supportingKeywords": [
+        "magenta tv angebote",
+        "kostenlos tv schauen",
+        "tv kostenlos",
+        "tv stream kostenlos",
+        "kostenlos tv"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "smart-iptv",
+      "url": "/themen/smart-iptv",
+      "primaryKeyword": "smart iptv",
+      "intent": "transactional",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 14800,
+      "keywordDifficulty": 0,
+      "cpc": 2.58,
+      "supportingKeywords": [
+        "iptv",
+        "was ist iptv",
+        "smart iptv pro",
+        "iptv smart net",
+        "iptv was ist das"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-kaufen",
+      "url": "/themen/iptv-kaufen",
+      "primaryKeyword": "iptv kaufen",
+      "intent": "transactional",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 9900,
+      "keywordDifficulty": 6,
+      "cpc": 1.45,
+      "supportingKeywords": [
+        "iptv",
+        "was ist iptv",
+        "iptv line kaufen",
+        "iptv was ist das",
+        "iptv m3u kaufen"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-anbieter",
+      "url": "/themen/iptv-anbieter",
+      "primaryKeyword": "iptv anbieter",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 9900,
+      "keywordDifficulty": 10,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptv",
+        "was ist iptv",
+        "iptv tv anbieter",
+        "iptv anbieter alle sender",
+        "iptv anbieter liste"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "magenta-tv-tarife",
+      "url": "/themen/magenta-tv-tarife",
+      "primaryKeyword": "magenta tv tarife",
+      "intent": "commercial",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 4400,
+      "keywordDifficulty": 30,
+      "cpc": 1.12,
+      "supportingKeywords": [
+        "magenta tv kostenlos",
+        "magenta tv angebote",
+        "magenta tv angebote neukunden",
+        "magenta tv abo",
+        "magenta tv flex kündigen"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-app",
+      "url": "/themen/iptv-app",
+      "primaryKeyword": "iptv app",
+      "intent": "transactional",
+      "clusterId": "apps-einrichtung",
+      "searchVolume": 3600,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "hot iptv app",
+        "iptv app windows",
+        "iptv pc app"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "device_specific_compatibility_data",
+        "technical_documentation",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "magenta-tv-senderliste",
+      "url": "/themen/magenta-tv-senderliste",
+      "primaryKeyword": "magenta tv senderliste",
+      "intent": "navigational",
+      "clusterId": "anbieter-detail",
+      "searchVolume": 3600,
+      "keywordDifficulty": 19,
+      "cpc": 1.71,
+      "supportingKeywords": [
+        "magenta tv log in",
+        "telekom magenta tv",
+        "magenta tv sport",
+        "magenta tv rock am ring",
+        "störung magenta tv"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-deutschland",
+      "url": "/themen/iptv-deutschland",
+      "primaryKeyword": "iptv deutschland",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 2900,
+      "keywordDifficulty": 11,
+      "cpc": 1.75,
+      "supportingKeywords": [
+        "iptv",
+        "was ist iptv",
+        "iptv was ist das",
+        "iptv anbieter deutschland",
+        "iptv kaufen deutschland"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "kostenlos-fernsehen-ueber-internet",
+      "url": "/themen/kostenlos-fernsehen-ueber-internet",
+      "primaryKeyword": "kostenlos fernsehen über internet",
+      "intent": "informational",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 2900,
+      "keywordDifficulty": 17,
+      "cpc": 1.91,
+      "supportingKeywords": [
+        "kostenlos fernsehen",
+        "kostenlos fernsehen schauen",
+        "kostenlos fernsehen gucken",
+        "fernsehen live kostenlos",
+        "ard fernsehen live kostenlos"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-germany",
+      "url": "/themen/iptv-germany",
+      "primaryKeyword": "iptv germany",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 2900,
+      "keywordDifficulty": 28,
+      "cpc": 1.85,
+      "supportingKeywords": [
+        "iptv",
+        "was ist iptv",
+        "iptv was ist das",
+        "germany premium iptv",
+        "iptv x"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-kostenlos",
+      "url": "/themen/iptv-kostenlos",
+      "primaryKeyword": "iptv kostenlos",
+      "intent": "commercial",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 2400,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptv smarters pro kostenlos",
+        "iptv app kostenlos",
+        "iptv kostenlos sky",
+        "iptv player kostenlos",
+        "iptv playlist kostenlos"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "kostenloses-iptv",
+      "url": "/themen/kostenloses-iptv",
+      "primaryKeyword": "kostenloses iptv",
+      "intent": "informational",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 2400,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "kostenlose iptv app"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "tv-streaming-kostenlos",
+      "url": "/themen/tv-streaming-kostenlos",
+      "primaryKeyword": "tv streaming kostenlos",
+      "intent": "informational",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 2400,
+      "keywordDifficulty": 41,
+      "cpc": 1.78,
+      "supportingKeywords": [
+        "magenta tv kostenlos",
+        "kostenlos tv schauen",
+        "tv kostenlos",
+        "tv stream kostenlos",
+        "kostenlos tv"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "internet-tv-anbieter",
+      "url": "/themen/internet-tv-anbieter",
+      "primaryKeyword": "internet tv anbieter",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 2400,
+      "keywordDifficulty": 69,
+      "cpc": 4.54,
+      "supportingKeywords": [
+        "internet tv",
+        "ip tv anbieter",
+        "iptv tv anbieter",
+        "telekom internet und tv",
+        "tv über internet"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-testline",
+      "url": "/themen/iptv-testline",
+      "primaryKeyword": "iptv testline",
+      "intent": "informational",
+      "clusterId": "anbieter-vergleich",
+      "searchVolume": 1900,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptvs"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-tv-anbieter",
+      "url": "/themen/iptv-tv-anbieter",
+      "primaryKeyword": "iptv tv anbieter",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 1900,
+      "keywordDifficulty": 22,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptv anbieter",
+        "internet tv anbieter",
+        "ip tv anbieter",
+        "iptv tv playlist",
+        "kabel tv anbieter"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "live-tv-deutschland",
+      "url": "/themen/live-tv-deutschland",
+      "primaryKeyword": "live tv deutschland",
+      "intent": "informational",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 1900,
+      "keywordDifficulty": 71,
+      "cpc": 1.1,
+      "supportingKeywords": [
+        "live to tv",
+        "live tv",
+        "lives tv",
+        "ntv live tv",
+        "n-tv live"
+      ],
+      "requiredVerification": [
+        "original_editorial_research"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "magenta-tv-kostenlos-testen",
+      "url": "/themen/magenta-tv-kostenlos-testen",
+      "primaryKeyword": "magenta tv kostenlos testen",
+      "intent": "informational",
+      "clusterId": "anbieter-vergleich",
+      "searchVolume": 1600,
+      "keywordDifficulty": 32,
+      "cpc": 7.44,
+      "supportingKeywords": [
+        "alternative zu magenta tv",
+        "iptv kostenlos testen",
+        "waipu tv kostenlos testen",
+        "magenta tv 7 tage kostenlos testen"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "magentatv-app",
+      "url": "/themen/magentatv-app",
+      "primaryKeyword": "magentatv app",
+      "intent": "transactional",
+      "clusterId": "apps-einrichtung",
+      "searchVolume": 1600,
+      "keywordDifficulty": 44,
+      "cpc": 1.92,
+      "supportingKeywords": [],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "device_specific_compatibility_data",
+        "technical_documentation",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "tv-ueber-internet-kostenlos",
+      "url": "/themen/tv-ueber-internet-kostenlos",
+      "primaryKeyword": "tv über internet kostenlos",
+      "intent": "informational",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 1600,
+      "keywordDifficulty": 49,
+      "cpc": 1.76,
+      "supportingKeywords": [
+        "magenta tv kostenlos",
+        "kostenlos tv schauen",
+        "tv kostenlos",
+        "tv stream kostenlos",
+        "kostenlos tv"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "magenta-tv-sender-sortieren",
+      "url": "/themen/magenta-tv-sender-sortieren",
+      "primaryKeyword": "magenta tv sender sortieren",
+      "intent": "navigational",
+      "clusterId": "anbieter-detail",
+      "searchVolume": 1300,
+      "keywordDifficulty": 0,
+      "cpc": 22.75,
+      "supportingKeywords": [
+        "magenta tv log in",
+        "telekom magenta tv",
+        "magenta tv sport",
+        "störung magenta tv",
+        "magenta tv senderliste"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "o2-tv-kosten",
+      "url": "/themen/o2-tv-kosten",
+      "primaryKeyword": "o2 tv kosten",
+      "intent": "commercial",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 1300,
+      "keywordDifficulty": 21,
+      "cpc": 0.95,
+      "supportingKeywords": [
+        "freenet tv kosten",
+        "kosten waipu tv",
+        "apple tv abo kosten",
+        "o2 tv angebote",
+        "eintracht tv kosten"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-fire-tv",
+      "url": "/themen/iptv-fire-tv",
+      "primaryKeyword": "iptv fire tv",
+      "intent": "commercial",
+      "clusterId": "streaming-hardware",
+      "searchVolume": 1000,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "fire tv stick",
+        "downloader fire tv",
+        "was ist fire tv",
+        "stremio fire tv",
+        "ambient-tv auf fire tv"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "device_specific_compatibility_data"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "internet-tv-angebote",
+      "url": "/themen/internet-tv-angebote",
+      "primaryKeyword": "internet tv angebote",
+      "intent": "commercial",
+      "clusterId": "kosten-tarife",
+      "searchVolume": 1000,
+      "keywordDifficulty": 62,
+      "cpc": 5.03,
+      "supportingKeywords": [
+        "waipu tv angebote",
+        "magenta tv angebote",
+        "sonnenklar tv angebote",
+        "waipu tv angebot für bestandskunden",
+        "magenta tv angebote neukunden"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "bester-iptv-anbieter",
+      "url": "/themen/bester-iptv-anbieter",
+      "primaryKeyword": "bester iptv anbieter",
+      "intent": "commercial",
+      "clusterId": "anbieter-vergleich",
+      "searchVolume": 880,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptv-anbieter testsieger",
+        "bestes iptv",
+        "bester iptv anbieter deutschland",
+        "welche iptv box ist die beste",
+        "iptv anbieter vergleich"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-stick",
+      "url": "/themen/iptv-stick",
+      "primaryKeyword": "iptv stick",
+      "intent": "transactional",
+      "clusterId": "streaming-hardware",
+      "searchVolume": 880,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptv app für fire tv stick",
+        "iptv für fire tv stick"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "device_specific_compatibility_data",
+        "pricing_verification"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    },
+    {
+      "slug": "iptv-anbieter-alle-sender",
+      "url": "/themen/iptv-anbieter-alle-sender",
+      "primaryKeyword": "iptv anbieter alle sender",
+      "intent": "commercial",
+      "clusterId": "allgemein-ratgeber",
+      "searchVolume": 880,
+      "keywordDifficulty": 0,
+      "cpc": 0,
+      "supportingKeywords": [
+        "iptv anbieter",
+        "iptv tv anbieter",
+        "iptv alle sender",
+        "iptv anbieter liste",
+        "iptv-anbieter liste"
+      ],
+      "requiredVerification": [
+        "original_editorial_research",
+        "verified_provider_information"
+      ],
+      "indexable": false,
+      "publishStatus": "staged_noindex",
+      "wave": "wave-1-research-queue"
+    }
+  ]
+}
