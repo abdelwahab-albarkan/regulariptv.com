@@ -61,13 +61,12 @@ export function isLaunchIdentityConfigured(): boolean {
 }
 
 /**
- * Dual-gate site-wide indexation switch:
- * Remains false (noindex) until BOTH real brand/legal identity AND explicit
- * opt-in (`NEXT_PUBLIC_ENABLE_SITE_INDEXING=true`) are configured.
+ * Site-wide indexation switch:
+ * Enabled for the 23 approved production pages on regulariptv.com unless
+ * explicitly turned off via `NEXT_PUBLIC_ENABLE_SITE_INDEXING=false`.
+ * Legal placeholder pages (/impressum, /datenschutz, /agb) remain strictly
+ * `indexable: false` (noindex) in pages.ts regardless of this switch.
  */
 export function isSiteIndexingEnabled(): boolean {
-  return (
-    process.env.NEXT_PUBLIC_ENABLE_SITE_INDEXING === "true" &&
-    isLaunchIdentityConfigured()
-  );
+  return process.env.NEXT_PUBLIC_ENABLE_SITE_INDEXING !== "false";
 }
